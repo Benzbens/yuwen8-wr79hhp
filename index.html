@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>八上语文 · 每日闯关</title>
+<meta name="theme-color" content="#fbfaf6">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<meta name="description" content="每天练一组，错题明天再见。古诗文默写、课文听写、名著问答、阅读与作文，还有 8 条小视频。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='10' fill='%2309695a'/%3E%3Cpath d='M6 10 Q11 8 18 12 Q24 8 30 10V26Q24 24 18 28Q12 24 6 26Z' fill='white'/%3E%3C/svg%3E">
+<style>:root{--ink:#1a3431;--muted:#526962;--jade:#106a57;--mint:#e7f3ec;--line:#dfe6df;--gold:#a5531d;--paper:#fbfaf6;color:var(--ink);background:#eaf0ed;font:16px/1.58 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;-webkit-text-size-adjust:100%;--safe:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body,h1,h2,h3,h4,p{margin:0}
+button,textarea,select,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:transparent;display:inline-flex;align-items:center;justify-content:center;gap:7px;line-height:1.4;padding:0;touch-action:manipulation;border-radius:12px;-webkit-tap-highlight-color:transparent;text-align:center;transition:background .15s}
+button:active:not(:disabled){filter:brightness(.94)}
+button:disabled{opacity:.43;cursor:default}
+button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #55b2a3;outline-offset:1px}
+i{display:inline-flex;align-items:center;justify-content:center;font-style:normal;flex-shrink:0}
+i svg{width:1.28em;height:1.28em}
+[hidden]{display:none!important}
+.shell{max-width:760px;margin:auto;background:var(--paper);min-height:100vh;min-height:100dvh;box-shadow:0 0 40px #132e2410}
+main{padding:0 20px calc(96px + var(--safe))}
+#head,.row,.subtop,.datehead,.spread,.labelrow{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#head{height:68px;padding:0 21px}
+.brand{font-size:21px;font-weight:740;letter-spacing:-.6px}
+.brand span{font-size:13px;color:var(--jade);padding:2px 7px;background:var(--mint);border-radius:6px;letter-spacing:.7px}
+#score{font-size:14px;color:#754219;min-height:40px;font-weight:600}
+#score i{color:#cc741b;font-size:18px}
+#tabs{display:flex;align-items:center;justify-content:space-around;position:fixed;bottom:0;left:50%;transform:translateX(-50%);gap:1%;width:100%;max-width:760px;background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 18px #1d302805;height:calc(67px + var(--safe));padding:5px 6px calc(4px + var(--safe));z-index:6}
+#tabs button{flex:1;flex-direction:column;gap:3px;height:100%;font-size:14px;font-weight:520;color:#5c716d;position:relative}
+#tabs i{font-size:18px}
+#tabs button.on{color:var(--jade);font-weight:700;background:#eff7f2}
+#tabs small{position:absolute;left:calc(50% + 8px);top:2px;background:#c45b22;color:white;font-size:12px;padding:0 6px;border-radius:14px;border:2px solid white}
+h1{font-size:25px;font-weight:740;line-height:1.33;letter-spacing:-.5px}
+h2{font-size:19px;line-height:1.45}
+h3{font-size:17px}
+p{line-height:1.65}
+small,.small{font-size:14px;color:var(--muted);line-height:1.6;font-weight:400}
+.row{justify-content:flex-start}.spread{flex-wrap:wrap}
+.subtop{height:58px}.subtop>.plain{font-size:15px}
+.plain{color:var(--jade);font-weight:550;min-height:42px;font-size:14px}
+.daybar{display:flex;background:white;border:1px solid var(--line);border-radius:15px;margin-bottom:12px;padding:3px;align-items:center;gap:4px}
+.daybar button{flex:1;min-width:0;height:59px;color:#4a6660;display:flex;flex-direction:column;gap:0;font-size:13px;white-space:nowrap;border-radius:11px}
+.daybar b{font-size:18px;line-height:1.4}
+.daybar button.on{background:#176c59;color:#fff}
+.daybar button.cal{border-left:1px solid var(--line);border-radius:0;color:var(--jade);padding-left:4px;gap:4px}
+.cal i{font-size:16px}
+.hero{position:relative;overflow:hidden;background:#eef3e6;border-radius:21px;isolation:isolate;padding:21px;min-height:197px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero h1{margin:7px 0 4px;font-size:clamp(21px,5.7vw,29px);color:#103d34;max-width:71%;text-wrap:balance}
+.eyebrow{color:var(--jade);font-weight:600;line-height:1.45;font-size:14px}
+.hero .small{color:#36594d;font-size:14px}
+.mainbtn,.soft,.ghost,.peach{padding:10px 17px;font-weight:610;min-height:46px;line-height:1.45;font-size:16px}
+.mainbtn{background:#116d59;color:#fff;box-shadow:0 3px 8px #0c694317}
+.soft{background:#e7f2eb;color:var(--jade)}
+.ghost{border:1px solid #d7e1db;background:white}
+.peach{background:#fff0e2;color:#a44919}
+.hero .mainbtn{margin-top:17px;min-width:135px}
+.hero .return{font-size:13px;color:#1a6656;position:absolute;top:11px;right:11px;background:#ffffffd9;padding:8px 11px;border-radius:10px}
+.heading{margin:21px 0 10px;display:flex;align-items:center;justify-content:space-between;min-height:28px}
+.heading .plain{min-height:28px}
+.nudge{margin:12px 0 2px;display:flex;align-items:center;gap:10px;line-height:1.55;background:#fff2df;border-radius:12px;padding:12px 14px;color:#874817;font-size:15px;width:100%;text-align:left}
+.nudge i{font-size:17px}.nudge b{margin-left:auto;flex-shrink:0}
+.panel{border-radius:17px;background:white;border:1px solid var(--line);overflow:hidden;box-shadow:0 3px 9px #12281f03}
+.pad{padding:17px}
+.task{padding:13px 15px;display:flex;gap:12px;width:100%;align-items:center;text-align:left;border-radius:0;position:relative}
+.task+.task{border-top:1px solid #e7ece7}
+.tileicon{background:#e5f3ec;color:#147361;border-radius:13px;width:44px;height:44px;font:600 22px/1 'Songti SC','STSong',serif}
+.orange{background:#fff0e1;color:#af5421}
+.sky{background:#e8f1fb;color:#346698}
+.purple{background:#f2edfc;color:#76539a}
+.task div{flex:1;min-width:0}
+.task strong{display:block;font-size:16px;line-height:1.48;font-weight:620}
+.task .small{display:block;margin-top:2px;font-size:14px}
+.task .tag,.tag{font-size:14px;color:var(--jade);white-space:nowrap;font-weight:560}
+.task .done{background:var(--mint);padding:5px;border-radius:50%}
+.task .tileicon i{font-size:17px}
+.taskdone{background:#fbfffa}
+.streak{height:6px;background:#e5ede8;overflow:hidden;border-radius:8px;margin-top:7px}
+.streak span{display:block;height:100%;background:#22826a;border-radius:8px}
+.tip{padding:12px 14px;margin-top:13px;font-size:15px;color:#3d6257;background:#e9f3ec;border-radius:13px;line-height:1.67;word-break:break-word}
+.tip a,.small a{color:#116d59}
+.cover{background:linear-gradient(135deg,#d6efe2,#f4f7dd);border-radius:14px;width:72px;min-width:72px;height:92px;display:flex;position:relative;flex-direction:column;align-items:center;justify-content:space-evenly;overflow:hidden;color:#176d5c}
+.cover b{font-size:27px;line-height:1.2;font-weight:650;font-family:"Songti SC",serif}
+.cover i{border-radius:50%;color:white;background:#176d5c;width:28px;height:28px;font-size:13px}
+.cover:before{content:'';width:80px;height:80px;border:1px solid currentColor;opacity:.12;border-radius:50%;position:absolute;top:-32px;right:-42px}
+.c1,.c5{background:linear-gradient(150deg,#fbe2ca,#fff3e1);color:#af5421}.c1 i,.c5 i{background:#b15b27}
+.c2,.c3,.c7{background:linear-gradient(150deg,#deecfb,#eef7f9);color:#38638c}.c2 i,.c3 i,.c7 i{background:#3a6791}
+.videoRow{align-items:center;padding:14px;gap:14px}
+.videoRow .tag{display:block;margin-top:4px;color:#5e726a;font-size:13px}
+.bigtext{margin-top:9px}
+.tabs{display:flex;gap:8px;margin:15px 0;flex-wrap:wrap}
+.tabs button{flex:1;min-width:22%;min-height:42px;background:#fff;border:1px solid var(--line);font-size:15px}
+.tabs .on{background:var(--jade);color:white;border-color:var(--jade)}
+.topspace{margin-top:14px}
+.wide{width:100%}
+.pair{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.pair button{flex:1;min-width:105px}
+.qpanel{padding:20px;margin-top:17px;overflow:visible}
+.qpanel h2{font-size:20px;line-height:1.55;margin:12px 0 16px;white-space:pre-line}
+.extract{background:#f3f5ee;border-radius:11px;padding:13px 15px;line-height:1.85;font-family:"Songti SC",serif;font-size:18px;margin-top:15px;white-space:pre-line}
+.option{display:flex;width:100%;text-align:left;align-items:center;justify-content:flex-start;border:1.4px solid #dbe3dd;margin-top:11px;background:#fff;padding:12px 13px;min-height:53px;line-height:1.52;font-size:17px;gap:12px}
+.option:disabled{opacity:1}
+.option>b{width:27px;height:27px;border-radius:9px;background:#f1f4f1;color:#446255;display:grid;place-items:center;font-size:15px;flex:none}
+.option.good,.goodbg{background:#e8f6ec;color:#0d604d;border-color:#55ad8c}
+.option.bad,.badbg{background:#fff1e7;color:#9e4211;border-color:#e69c76}
+.option.good>b{background:#176c58;color:white}
+.option.bad>b{background:#b35021;color:white}
+.explain{border-radius:14px;padding:15px;margin-top:16px}
+.explain h3{margin-bottom:5px}
+.explain p{white-space:pre-line}
+.explain .why{color:#405b51;margin-top:8px}
+.openanswer{font-size:18px;line-height:1.65;white-space:pre-line;overflow-wrap:anywhere}
+.help{background:#fff5df;color:#784c20;border-radius:12px;padding:12px 14px;font-size:15px}
+#feedback{scroll-margin:16px}
+.practiceMode #tabs,.practiceMode #head{display:none}
+.practiceMode main{padding-bottom:calc(38px + var(--safe))}
+.clock{font-variant-numeric:tabular-nums;font-weight:650;font-size:16px}
+#pause{font-size:14px;min-height:42px;color:var(--jade)}
+#pause i{font-size:15px}
+.words{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.words span{padding:7px 13px;background:#fff;border-radius:9px;font-size:19px}
+audio{display:block;width:100%;margin:16px 0}
+video{width:100%;display:block;max-height:58vh;max-height:58dvh;aspect-ratio:9/16;object-fit:contain;background:#163e34;border-radius:16px;margin:auto}
+textarea,input[type=text],input[type=number]{font-size:16px;width:100%;background:white;border:1px solid #ccdcd5;border-radius:10px;padding:10px 12px;min-width:0}
+textarea{min-height:102px;margin-top:12px;resize:vertical;line-height:1.6}
+details{margin-top:14px}summary{cursor:pointer;min-height:28px;color:var(--jade);font-weight:600}
+section>p+p{margin-top:9px}
+.veil{position:fixed;inset:0;background:#102c2788;z-index:10;display:flex;align-items:flex-end;justify-content:center}
+#sheet{background:var(--paper);width:min(100%,740px);border-radius:22px 22px 0 0;max-height:88vh;max-height:88dvh;padding:10px 18px calc(24px + var(--safe));overflow:auto;overscroll-behavior:contain}
+.lock{overflow:hidden}
+.calday{display:flex;gap:14px;min-height:50px;padding:10px 12px;font-size:15px;border-bottom:1px solid var(--line);border-radius:0;align-items:center;width:100%;text-align:left;justify-content:flex-start}
+.calday.on{background:var(--mint);color:var(--jade);border-radius:12px}
+.calday b{flex:none;width:57px;font-variant-numeric:tabular-nums}.calday span{flex:1}.calday em{font-size:13px;font-style:normal}
+.brief{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:20px auto}
+.brief div{text-align:center}
+.brief b{display:block;font-size:25px;color:var(--jade)}
+.drawerclose{width:42px;min-height:42px;background:#eaf1ec}
+.titlepage{padding-top:8px}
+.titlepage h1{margin:0 0 5px}
+.titlepage p{font-size:15px;color:var(--muted)}
+.smallfoot{font-size:13px;line-height:1.7;margin-top:22px;color:#5b7169}
+.resulttitle{text-align:center;margin:22px 0}
+.resulttitle b{font-size:44px;font-weight:650;color:#126a57}
+@media(min-width:650px){main{padding-left:34px;padding-right:34px}#head{padding:0 34px}.hero{min-height:228px;padding-left:32px}.hero>svg{width:525px;left:auto}.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.cols .panel{margin:0}.task{padding:15px 19px}.daybar{padding:5px}.qpanel{padding:26px}}
+@media(max-width:420px){main{padding-left:14px;padding-right:14px}#head{padding:0 16px;height:61px}.hero{padding:17px;min-height:184px}.hero .small{font-size:13px;max-width:70%}.hero h1{font-size:22px}.hero .mainbtn{min-height:43px;font-size:16px}.task{padding:13px 12px;gap:10px}.qpanel{padding:16px}.task .tileicon{width:39px;height:42px}.qpanel h2{font-size:19px}}
+@media(max-width:365px){main{padding-left:11px;padding-right:11px}.brand{font-size:19px}.brand span{display:none}.hero{padding:15px}.hero h1{font-size:20px;max-width:75%}.hero .small{font-size:13px}.task .small{font-size:13px}.task .tileicon{width:35px;height:38px}.daybar{gap:0}.daybar b{font-size:16px}.daybar button{font-size:12px}.qpanel{padding:14px}#tabs button{font-size:13px}.pair button{padding:10px 8px}}
+.task strong,.task .small{overflow-wrap:anywhere;white-space:pre-line}
+.task .small{max-height:8em;overflow:auto}
+#feedback{padding-bottom:10px}
+#sheet:has(video) .subtop{position:sticky;top:-10px;background:var(--paper);z-index:1}
+#sheet video{width:auto;max-width:100%;height:51vh;height:51dvh;max-height:640px}
+#sheet>video+h2{font-size:17px}
+#sheet .tip{margin-top:8px}
+.mainbtn.wide.topspace{margin-top:16px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head><body>
+<div class="shell"><header id="head"><button class="brand" data-a="home" aria-label="回到今日闯关"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#126957"/><circle cx="23" cy="11" r="5.5" fill="#ffb163"/><path d="M5 13Q14 13 20 20Q27 14 35 13L34 28Q27 27 20 32Q14 27 6 28Z" fill="#fffdf0" stroke="#126957" stroke-width="2"/><path d="M20 20V32" stroke="#126957" stroke-width="1.8"/></svg>语文闯关<span>八上</span></button><button id="score" data-a="stats"></button></header>
+<main id="main"><p class="small">正在打开练习…</p></main>
+<nav id="tabs" aria-label="学习导航"></nav>
+</div><div class="veil" id="veil" hidden><section id="sheet" role="dialog" aria-modal="true"></section></div>
+<noscript>请用手机浏览器打开并启用 JavaScript。</noscript>
+<template id="landscape">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 480 240" preserveAspectRatio="xMaxYMax slice">
+<defs><linearGradient id="rear" x2="0" y2="1"><stop stop-color="#abcbb5"/><stop offset="1" stop-color="#e7efe1"/></linearGradient>
+<linearGradient id="cliff" x2=".3" y2="1"><stop stop-color="#4e9385"/><stop offset="1" stop-color="#b8d8c8"/></linearGradient>
+<linearGradient id="lake" x2=".5" y2="1"><stop stop-color="#d9eadc"/><stop offset="1" stop-color="#93c9bc"/></linearGradient>
+<linearGradient id="mist"><stop stop-color="#eef3e6"/><stop offset=".47" stop-color="#eef3e6" stop-opacity=".9"/><stop offset=".75" stop-color="#eef3e6" stop-opacity=".03"/><stop offset="1" stop-color="#eef3e6" stop-opacity="0"/></linearGradient>
+<g id="pine"><path d="m0 0 1-34" stroke="#306c58" stroke-width="1.6"/><path d="M1-42 -5-28 -2-29 -10-17 -4-19 -14-7 0-10 12-6 6-16 10-15 2-29 6-26Z" fill="#387765"/></g></defs>
+<rect width="480" height="240" fill="#eef3e6"/>
+<circle cx="366" cy="56" r="28" fill="#f39b62"/>
+<path d="M306 62H390M351 71H423" stroke="#f9f4dc" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+<path d="M0 124 182 62 257 109 278 85 292 94 307 80 315 81 329 60 349 100 360 94 379 110 402 81 411 71 418 77 436 52 480 111V180H0Z" fill="url(#rear)"/>
+<path d="M0 143H160Q220 153 263 96L280 99 301 123 315 103 328 119 350 98 366 134 388 126 405 152 429 118 480 128V196H0Z" fill="#a2cdbd"/>
+<path d="m275 112 43 23 48 15 57-3 57 32H170Z" fill="#cce0ce"/>
+<path d="M313 164Q359 152 407 160L480 149V240H0V157Z" fill="url(#lake)"/>
+<path d="M480 43 452 57 429 103 414 110 401 141 367 162 480 169Z" fill="url(#cliff)"/>
+<path d="M480 39 470 73 454 96 450 116 427 143 393 162 480 168Z" fill="#397d6a"/>
+<path d="M449 126 464 109 456 126 435 145M466 155 438 161 466 146" fill="#6aa490"/>
+<path d="M0 135 142 85 208 128 245 79 267 95 282 132 309 140 315 155 357 167 0 197Z" fill="url(#cliff)"/>
+<path d="M252 129 283 146 299 169 317 174 291 178 228 174Z" fill="#4e927b"/>
+<path d="M326 186H402M353 175H432M267 205H337M339 219H414M282 195H320M390 194H457" fill="none" stroke="#f9f8dc" stroke-width="2.3" stroke-linecap="round"/>
+<g transform="translate(366 203)"><path d="M-29-6Q-9 0 28-6L16 1H-18Z" fill="#66442e"/><path d="M-5-6-5-43" stroke="#795032" stroke-width="1.3"/><path d="M-7-44Q-14-24-27-10L-6-9ZM-2-37Q9-24 17-11L-3-10Z" fill="#fff8df" stroke="#ad7953" stroke-width=".9"/><path d="M-20 5H12M-8 9H22" stroke="#488a75" stroke-linecap="round"/></g>
+<g fill="none" stroke="#40685e" stroke-width="1.7" stroke-linecap="round"><path d="M294 45q6 0 10 5 3-7 9-8M316 34q4 0 7 4 2-5 7-6M279 37q4 0 7 4 2-5 7-6"/></g>
+<use href="#pine" transform="translate(465 178) scale(1.6)"/><use href="#pine" transform="translate(442 179) scale(1)"/><use href="#pine" transform="translate(417 181) scale(.75)"/>
+<path d="M480 164Q424 176 396 183L480 190ZM480 207 428 224 402 226 350 240H480Z" fill="#2a6c5b"/>
+<rect fill="url(#mist)" width="480" height="240"/>
+</svg>
+</template>
+<script>const DATA={"qs":[{"id":"v1a","cat":"文言","unit":"三峡 · 前半篇","group":1,"sub":"释义","kind":"pick","q":"“自三峡七百里中”和“自非亭午夜分”中的“自”各是什么意思？","opts":["从，亲自","如果，在","在，如果"],"ans":2,"why":"前句交代地点，后句提出假设。后一个“自”要连着“非”理解。"},{"id":"v1b","cat":"文言","unit":"三峡 · 前半篇","group":1,"sub":"释义","kind":"pick","q":"“略无阙处”的“阙”指什么？","opts":["空隙、缺口","低矮的山谷","高大的宫门"],"ans":0,"why":"两岸群山连成一片。“阙”同“缺”，这里指山与山之间的空隙。"},{"id":"v1c","cat":"文言","unit":"三峡 · 前半篇","group":1,"sub":"释义","kind":"pick","q":"“至于夏水襄陵”中的“襄”是什么意思？","opts":["从上往下冲","升到高处、漫上","在原地打转"],"ans":1,"why":"“陵”是山陵，夏天水涨得高，甚至漫上山陵。"},{"id":"v1d","cat":"文言","unit":"三峡 · 前半篇","group":1,"sub":"释义","kind":"pick","q":"“沿溯阻绝”的“沿”和“溯”如何区分？","opts":["沿是沿岸走，溯是渡江过河","沿是逆流而上，溯是顺流而下","沿是顺流而下，溯是逆流而上"],"ans":2,"why":"想想“追溯源头”，要逆着水流才能回到源头。"},{"id":"v1e","cat":"文言","unit":"三峡 · 前半篇","group":1,"sub":"释义","kind":"pick","q":"“虽乘奔御风，不以疾也”的“奔”指什么？","opts":["奔涌的江水","飞奔的马","飞快地奔跑"],"ans":1,"why":"“乘”后面要接能乘坐的事物。这里用马的速度衬托行船之快。"},{"id":"v1f","cat":"文言","unit":"三峡 · 前半篇","group":1,"sub":"翻译","kind":"write","q":"用现代汉语翻译“自非亭午夜分，不见曦月”。","ans":"如果不是正午，就看不见太阳。如果不是半夜，就看不见月亮。","why":"把正午和太阳、半夜和月亮分别配对。“曦”在这里指太阳。"},{"id":"v1g","cat":"文言","unit":"三峡 · 前半篇","group":1,"sub":"翻译","kind":"write","q":"用现代汉语翻译“虽乘奔御风，不以疾也”。","ans":"即使骑上飞奔的马，驾着风，也没有这么快。","why":"“虽”表示即使。比较的对象是上文顺流而下的船。"},{"id":"v1h","cat":"文言","unit":"三峡 · 前半篇","group":1,"sub":"默写","kind":"write","q":"补出写山势高峻、挡住天日的八个字。“两岸连山，略无阙处。____，____。”","ans":"重岩叠嶂，隐天蔽日","why":"“嶂”是像屏障一样的山峰，左边用山字旁。"},{"id":"v1i","cat":"文言","unit":"三峡 · 前半篇","group":1,"sub":"默写","kind":"write","q":"补出写船行极快的两句。“有时____，____，其间千二百里。”","ans":"朝发白帝，暮到江陵","why":"按早晨出发、傍晚到达的顺序写。别把“暮”写成“幕”。"},{"id":"v2a","cat":"文言","unit":"三峡 · 后半篇","group":2,"sub":"释义","kind":"pick","q":"“沿溯阻绝”和“哀转久绝”中，两个“绝”各指什么？","opts":["断绝、消失","极高、断绝","消失、极高"],"ans":0,"why":"前一句说航道不通，后一句说猿声很久才听不见。看准“绝”前面的主语。"},{"id":"v2b","cat":"文言","unit":"三峡 · 后半篇","group":2,"sub":"释义","kind":"pick","q":"“素湍绿潭”中，“素湍”写的是什么？","opts":["白色的急流","清澈的深潭","平静的浅滩"],"ans":0,"why":"“素”和“绿”都写颜色，“湍”与“潭”一动一静。"},{"id":"v2c","cat":"文言","unit":"三峡 · 后半篇","group":2,"sub":"释义","kind":"pick","q":"“清荣峻茂，良多趣味”的“良”该怎样解释？","opts":["善良","好东西","很，甚"],"ans":2,"why":"这里的“良”放在“多”前，表示程度。"},{"id":"v2d","cat":"文言","unit":"三峡 · 后半篇","group":2,"sub":"释义","kind":"pick","q":"“属引凄异”里的“属引”怎样描述猿声？","opts":["声音微弱，几乎听不见","接连不断，拖得很长","忽高忽低，时有时无"],"ans":1,"why":"“属”读 zhǔ，表示连接。“引”表示延长。"},{"id":"v2e","cat":"文言","unit":"三峡 · 后半篇","group":2,"sub":"释义","kind":"pick","q":"“空谷传响”中的“响”具体指什么？","opts":["江水的轰鸣","猿叫的回声","渔人的歌声"],"ans":1,"why":"前文先有高处的猿啼，山谷再把声音传回来。"},{"id":"v2f","cat":"文言","unit":"三峡 · 后半篇","group":2,"sub":"翻译","kind":"write","q":"用现代汉语翻译“每至晴初霜旦，林寒涧肃”。","ans":"每到天刚放晴的时候或下霜的早晨，树林里一片寒冷，山涧里一片肃杀。","why":"“晴初”是天刚放晴，“旦”是早晨。把林和涧两处景物都译出来。"},{"id":"v2g","cat":"文言","unit":"三峡 · 后半篇","group":2,"sub":"翻译","kind":"write","q":"用现代汉语翻译“清荣峻茂，良多趣味”。","ans":"水清，树木繁茂，山高，草木茂盛，真有许多趣味。","why":"四个字分写不同景物。翻译时分别补出水、树、山、草。"},{"id":"v2h","cat":"文言","unit":"三峡 · 后半篇","group":2,"sub":"默写","kind":"write","q":"补出春冬水景。“春冬之时，则____，____。”","ans":"素湍绿潭，回清倒影","why":"先写白色急流和碧绿深潭，再写回旋的清波和水中倒影。分清“湍”和“潭”。"},{"id":"v2i","cat":"文言","unit":"三峡 · 后半篇","group":2,"sub":"默写","kind":"write","q":"补出写猿啼回声的两句。“常有高猿长啸，属引凄异，____，____。”","ans":"空谷传响，哀转久绝","why":"“转”写声音婉转。注意课文用“转”。"},{"id":"v3a","cat":"文言","unit":"答谢中书书","group":3,"sub":"释义","kind":"pick","q":"“未复有能与其奇者”中，“与”应怎样读、怎样讲？","opts":["yù，欣赏、领悟","yǔ，和、跟","yú，表示疑问"],"ans":0,"why":"这里写能领略山川奇景的人。“与”有参与欣赏的意思。"},{"id":"v3b","cat":"文言","unit":"答谢中书书","group":3,"sub":"释义","kind":"pick","q":"“晓雾将歇”的“歇”是什么意思？","opts":["停留","歇息","消散"],"ans":2,"why":"“晓雾”是清晨的雾。雾渐渐散开，周围的景物就清楚了。"},{"id":"v3c","cat":"文言","unit":"答谢中书书","group":3,"sub":"释义","kind":"pick","q":"“夕日欲颓”的“颓”写太阳怎样了？","opts":["升起，刚刚露头","被云遮住","坠落，快要下山"],"ans":2,"why":"“欲”表示将要，联系“夕日”就能判断运动方向。"},{"id":"v3d","cat":"文言","unit":"答谢中书书","group":3,"sub":"释义","kind":"pick","q":"“沉鳞竞跃”中的“沉鳞”指什么？","opts":["潜游水中的鱼","水面细碎的波纹","沉入河底的鳞片"],"ans":0,"why":"“鳞”是鱼身上的一部分，这里借它指整条鱼。"},{"id":"v3e","cat":"文言","unit":"答谢中书书","group":3,"sub":"释义","kind":"pick","q":"“青林翠竹，四时俱备”中的“四时”指什么？","opts":["一天的四个时辰","一年四季","四个不同的地方"],"ans":1,"why":"“俱”是都。山间四季都可以看到青林翠竹。"},{"id":"v3f","cat":"文言","unit":"答谢中书书","group":3,"sub":"翻译","kind":"write","q":"用现代汉语翻译“自康乐以来，未复有能与其奇者”。","ans":"自从谢灵运以来，再没有能欣赏这山水奇景的人了。","why":"“康乐”指谢灵运。“未复”要译出“再没有”，“其”指眼前的山川。"},{"id":"v3g","cat":"文言","unit":"答谢中书书","group":3,"sub":"翻译","kind":"write","q":"用现代汉语翻译“晓雾将歇，猿鸟乱鸣”。","ans":"清晨的薄雾将要消散，猿和鸟此起彼伏地鸣叫。","why":"注意“将”是将要。“乱”写各种叫声交织在一起。"},{"id":"v3h","cat":"文言","unit":"答谢中书书","group":3,"sub":"默写","kind":"write","q":"补出作者抬头、低头各见一景的两句。“山川之美，古来共谈。____，____。”","ans":"高峰入云，清流见底","why":"“入云”显出山高，“见底”显出水清。峰与流的位置不要颠倒。"},{"id":"v3i","cat":"文言","unit":"答谢中书书","group":3,"sub":"默写","kind":"write","q":"补出与清晨景色相对的黄昏景色。“夕日____，沉鳞____。”","ans":"欲颓，竞跃","why":"“颓”右边是“页”。鱼儿争着跃起，用“竞”。"},{"id":"v4a","cat":"文言","unit":"记承天寺夜游","group":4,"sub":"释义","kind":"pick","q":"“但少闲人如吾两人者耳”里，“但”“耳”分别表示什么？","opts":["只是、罢了","但是、耳朵","只要、而已"],"ans":0,"why":"“但”限制范围，“耳”收住语气，读出淡淡的感叹。"},{"id":"v4b","cat":"文言","unit":"记承天寺夜游","group":4,"sub":"释义","kind":"pick","q":"“念无与为乐者”中的“念”是什么意思？","opts":["怀念","想到","朗读"],"ans":1,"why":"苏轼看到美景，想到没有人同赏，这才出门寻友。"},{"id":"v4c","cat":"文言","unit":"记承天寺夜游","group":4,"sub":"释义","kind":"pick","q":"“相与步于中庭”的“相与”是什么意思？","opts":["相互赠送","赞同","一同"],"ans":2,"why":"两位朋友都没有睡，于是一同在院子里散步。"},{"id":"v4d","cat":"文言","unit":"记承天寺夜游","group":4,"sub":"释义","kind":"pick","q":"“庭下如积水空明”的“空明”形容什么？","opts":["院子空无一人","天空刚刚明亮","水清澈透明的样子"],"ans":2,"why":"作者把月光比成一片清水。“空明”写出了月色的澄澈。"},{"id":"v4e","cat":"文言","unit":"记承天寺夜游","group":4,"sub":"释义","kind":"pick","q":"“盖竹柏影也”的“盖”怎样解释？","opts":["大概是","覆盖","屋盖"],"ans":0,"why":"“盖”引出对眼前景象的解释，原来那些水草般的花纹是树影。"},{"id":"v4f","cat":"文言","unit":"记承天寺夜游","group":4,"sub":"翻译","kind":"write","q":"用现代汉语翻译“念无与为乐者，遂至承天寺寻张怀民”。","ans":"想到没有可以和我一起游乐的人，于是到承天寺去找张怀民。","why":"补出“和我一起”的意思。“遂”表示于是，“寻”是寻找。"},{"id":"v4g","cat":"文言","unit":"记承天寺夜游","group":4,"sub":"翻译","kind":"write","q":"用现代汉语翻译“怀民亦未寝，相与步于中庭”。","ans":"张怀民也还没有睡，我们便一起在庭院里散步。","why":"“亦”是也，“寝”是睡觉。“步于中庭”要按现代语序来译。"},{"id":"v4h","cat":"文言","unit":"记承天寺夜游","group":4,"sub":"默写","kind":"write","q":"写出夜游的直接起因。“解衣欲睡，____，____。”","ans":"月色入户，欣然起行","why":"“户”指门。先是月光照进来，接着作者高兴地起身。"},{"id":"v4i","cat":"文言","unit":"记承天寺夜游","group":4,"sub":"默写","kind":"write","q":"补全描写庭院月色的句子。“庭下如积水空明，____，____。”","ans":"水中藻、荇交横，盖竹柏影也","why":"“藻”和“荇”都是水草名，都有草字头。“荇”下面是“行”。"},{"id":"v5a","cat":"文言","unit":"与朱元思书","group":5,"sub":"释义","kind":"pick","q":"“猛浪若奔”和“虽乘奔御风”的“奔”各指什么？","opts":["前者是奔跑，后者是奔马","两处都指飞奔的马","前者是波浪，后者是大风"],"ans":1,"why":"“若”后接比喻的对象，“乘”后接坐骑。两处都可以换成“奔马”。"},{"id":"v5b","cat":"文言","unit":"与朱元思书","group":5,"sub":"释义","kind":"pick","q":"“自富阳至桐庐一百许里”中的“许”是什么意思？","opts":["处所，表示地点","答应，表示许可","左右，表示约数"],"ans":2,"why":"“许”跟在数字后，表示路程约有一百里。"},{"id":"v5c","cat":"文言","unit":"与朱元思书","group":5,"sub":"释义","kind":"pick","q":"“负势竞上”里的“负”是什么意思？","opts":["背着","凭借","辜负"],"ans":1,"why":"写群山凭借高峻的地势，仿佛争着向高处伸展。"},{"id":"v5d","cat":"文言","unit":"与朱元思书","group":5,"sub":"释义","kind":"pick","q":"“鸢飞戾天者”中的“戾”是什么意思？","opts":["至，到达","违背","凶暴"],"ans":0,"why":"“天”是到达的地方。借鸢飞得极高来比喻追求高位。"},{"id":"v5e","cat":"文言","unit":"与朱元思书","group":5,"sub":"释义","kind":"pick","q":"“窥谷忘反”里的“反”是什么意思？","opts":["同“返”，返回","相反","反对"],"ans":0,"why":"“忘反”写山谷让人流连。默写原文保留“反”。"},{"id":"v5f","cat":"文言","unit":"与朱元思书","group":5,"sub":"翻译","kind":"write","q":"用现代汉语翻译“急湍甚箭，猛浪若奔”。","ans":"湍急的水流比箭还快，凶猛的浪头像飞奔的马。","why":"“甚箭”补出比较词“比”，“若”译成“像”。前后两句的写法有别。"},{"id":"v5g","cat":"文言","unit":"与朱元思书","group":5,"sub":"翻译","kind":"write","q":"用现代汉语翻译“经纶世务者，窥谷忘反”。","ans":"筹划治理国家大事的人，看见这山谷就流连忘返。","why":"“经纶”是筹划、治理。“窥”在这里是看，译文中的“返”写现代用字。"},{"id":"v5h","cat":"文言","unit":"与朱元思书","group":5,"sub":"默写","kind":"write","q":"补出从游鱼和细石侧面表现水清的两句。“水皆缥碧，千丈见底。____，____。”","ans":"游鱼细石，直视无碍","why":"连水下的小石子也看得清。“碍”是阻碍，左边是石字旁。"},{"id":"v5i","cat":"文言","unit":"与朱元思书","group":5,"sub":"默写","kind":"write","q":"补全两类人见到美景后的反应。“鸢飞戾天者，____”和“经纶世务者，____”。","ans":"望峰息心，窥谷忘反","why":"望峰对应向上看，窥谷对应向下看。“息心”指平息追求名利的心。"},{"id":"v6a","cat":"文言","unit":"得道多助，失道寡助","group":6,"sub":"释义","kind":"pick","q":"守城一方“委而去之”，这里的“委”和“去”分别是什么意思？","opts":["委托、前往","弯曲、除掉","放弃、离开"],"ans":2,"why":"守城一方连城池都不要了。“去”表示离开原来的地方。"},{"id":"v6b","cat":"文言","unit":"得道多助，失道寡助","group":6,"sub":"释义","kind":"pick","q":"“池非不深也”的“池”指什么？","opts":["储水的水池","护城河","城里的池塘"],"ans":1,"why":"前面谈城墙，后面谈武器，都是防守条件。城外用来防守的是护城河。"},{"id":"v6c","cat":"文言","unit":"得道多助，失道寡助","group":6,"sub":"释义","kind":"pick","q":"“兵革非不坚利也”的“兵革”指什么？","opts":["作战士兵","武器装备","士兵的皮鞋"],"ans":1,"why":"“兵”指兵器，“革”指皮革制成的盔甲盾牌等。"},{"id":"v6d","cat":"文言","unit":"得道多助，失道寡助","group":6,"sub":"释义","kind":"pick","q":"“亲戚畔之”的“畔”应怎样解释？","opts":["同“叛”，背叛","划清田界","在旁边守候"],"ans":0,"why":"与下文“天下顺之”的“顺”对照，一个背离，一个归顺。"},{"id":"v6e","cat":"文言","unit":"得道多助，失道寡助","group":6,"sub":"释义","kind":"pick","q":"“得道者多助”中的“道”具体指什么？","opts":["通往都城的道路","作战时获得的消息","施行仁政的治国之道"],"ans":2,"why":"作者把人心向背和国家治理联系起来。能实行仁政，才容易得到帮助。"},{"id":"v6f","cat":"文言","unit":"得道多助，失道寡助","group":6,"sub":"翻译","kind":"write","q":"用现代汉语翻译“城非不高也，池非不深也”。","ans":"城墙并非不高，护城河并非不深。","why":"两个“非不”都是双重否定，说明原有防守条件其实很好。"},{"id":"v6g","cat":"文言","unit":"得道多助，失道寡助","group":6,"sub":"翻译","kind":"write","q":"用现代汉语翻译“得道者多助，失道者寡助”。","ans":"实行仁政的君主，帮助他的人多。违背仁政的君主，帮助他的人少。","why":"“者”指人，“寡”和“多”相对。要说清是谁得到帮助。"},{"id":"v6h","cat":"文言","unit":"得道多助，失道寡助","group":6,"sub":"默写","kind":"write","q":"把开头比较三个取胜条件的句子补完整。“____，地利不如人和。”","ans":"天时不如地利","why":"三个关键词按天时、地利、人和的次序递进。"},{"id":"v6i","cat":"文言","unit":"得道多助，失道寡助","group":6,"sub":"默写","kind":"write","q":"补出两种情形的结果。“寡助之至，____”与“多助之至，____”。","ans":"亲戚畔之，天下顺之","why":"从身边的亲属写到天下人。原文用“畔”，左边是田字旁。"},{"id":"v7a","cat":"文言","unit":"生于忧患，死于安乐","group":7,"sub":"释义","kind":"pick","q":"“人恒过，然后能改”中，“过”作什么解释？","opts":["越过","经历","犯错误"],"ans":2,"why":"“过”在句中表示动作。人常常犯了错，才会去改正。"},{"id":"v7b","cat":"文言","unit":"生于忧患，死于安乐","group":7,"sub":"释义","kind":"pick","q":"“舜发于畎亩之中”的“发”指什么？","opts":["兴起，这里指被任用","发放粮食","出发去耕田"],"ans":0,"why":"看后面连续出现的“举”，这些句子都在说人才被任用。"},{"id":"v7c","cat":"文言","unit":"生于忧患，死于安乐","group":7,"sub":"释义","kind":"pick","q":"“曾益其所不能”的“曾”是什么意思？","opts":["曾经","同“增”，增加","竟然"],"ans":1,"why":"这里读 zēng。“曾益”连在一起，写能力比原来增长了。"},{"id":"v7d","cat":"文言","unit":"生于忧患，死于安乐","group":7,"sub":"释义","kind":"pick","q":"“困于心，衡于虑，而后作”里的“作”指什么？","opts":["奋起，有所作为","假装思考","写作文章"],"ans":0,"why":"内心困苦、思路不通，反而激励人振作起来。"},{"id":"v7e","cat":"文言","unit":"生于忧患，死于安乐","group":7,"sub":"释义","kind":"pick","q":"“入则无法家拂士”中的“拂士”指谁？","opts":["专门执掌法律的官吏","辅佐君主的贤士","前来侵犯的敌军"],"ans":1,"why":"“拂”同“弼”，读 bì，有辅佐的意思。前面的“法家”指守法度的大臣。"},{"id":"v7f","cat":"文言","unit":"生于忧患，死于安乐","group":7,"sub":"翻译","kind":"write","q":"用现代汉语翻译“困于心，衡于虑，而后作”。","ans":"内心困苦，思虑堵塞，然后才能奋起有所作为。","why":"“衡”同“横”，这里有梗塞的意思。“而后”要译出先后关系。"},{"id":"v7g","cat":"文言","unit":"生于忧患，死于安乐","group":7,"sub":"翻译","kind":"write","q":"用现代汉语翻译“所以动心忍性，曾益其所不能”。","ans":"用这些来使他的内心受到震撼，使他的性格坚忍起来，增加他原来没有的才能。","why":"“所以”译为“用来”。“动”“忍”都要译出“使”的意思。"},{"id":"v7h","cat":"文言","unit":"生于忧患，死于安乐","group":7,"sub":"默写","kind":"write","q":"补出孟子列举的前两重磨炼。“故天将降大任于是人也，____，____，饿其体肤。”","ans":"必先苦其心志，劳其筋骨","why":"先是内心，再是身体。第一空要写“必先”。"},{"id":"v7i","cat":"文言","unit":"生于忧患，死于安乐","group":7,"sub":"默写","kind":"write","q":"补出结尾的论断。“然后知____也。”","ans":"生于忧患而死于安乐","why":"课文结尾有连接词“而”。不要直接照抄篇名里的逗号。"},{"id":"v8a","cat":"文言","unit":"富贵不能淫","group":8,"sub":"释义","kind":"pick","q":"“戒之曰”和“必敬必戒”中，两个“戒”分别是什么意思？","opts":["谨慎、告诫","戒除、惩罚","告诫、谨慎"],"ans":2,"why":"前一个是母亲叮嘱女儿的动作，后一个是母亲希望女儿持有的态度。"},{"id":"v8b","cat":"文言","unit":"富贵不能淫","group":8,"sub":"释义","kind":"pick","q":"“岂不诚大丈夫哉”中的“诚”是什么意思？","opts":["如果","诚实守信","真正，确实"],"ans":2,"why":"景春用反问肯定自己的判断，试把“诚”换成“确实”来读。"},{"id":"v8c","cat":"文言","unit":"富贵不能淫","group":8,"sub":"释义","kind":"pick","q":"“是焉得为大丈夫乎”的“焉”是什么意思？","opts":["怎么，哪里","在这里","如此，这样"],"ans":0,"why":"孟子用反问表示不认同。“焉得”可以理解为“怎么能”。"},{"id":"v8d","cat":"文言","unit":"富贵不能淫","group":8,"sub":"释义","kind":"pick","q":"“与民由之”的“由”是什么意思？","opts":["由于","遵循","任凭"],"ans":1,"why":"“之”指前文谈到的正道。得志时要同百姓一起按正道行事。"},{"id":"v8e","cat":"文言","unit":"富贵不能淫","group":8,"sub":"释义","kind":"pick","q":"“富贵不能淫”中的“淫”在句中应怎样译？","opts":["使人富裕","使人放弃财物","使人迷惑"],"ans":2,"why":"富贵、贫贱和威武都是外在处境。“淫”“移”“屈”都写它们对人的影响。"},{"id":"v8f","cat":"文言","unit":"富贵不能淫","group":8,"sub":"翻译","kind":"write","q":"用现代汉语翻译“得志，与民由之”。","ans":"能够实现自己的志向时，就同百姓一起遵循正道而行。","why":"“得志”写志向得以实现，“与民”点出同谁一起走正道。"},{"id":"v8g","cat":"文言","unit":"富贵不能淫","group":8,"sub":"翻译","kind":"write","q":"用现代汉语翻译“富贵不能淫，贫贱不能移，威武不能屈”。","ans":"富贵不能使他迷惑，贫贱不能使他的意志动摇，威势武力不能使他屈服。","why":"三句并列，各有一个“使”的意思。注意区分迷惑、动摇和屈服。"},{"id":"v8h","cat":"文言","unit":"富贵不能淫","group":8,"sub":"默写","kind":"write","q":"按原文补出大丈夫立身处世的三句话。“居天下之广居，____，____。”","ans":"立天下之正位，行天下之大道","why":"按“居、立、行”的顺序记。三个比喻分别对应仁、礼、义。"},{"id":"v8i","cat":"文言","unit":"富贵不能淫","group":8,"sub":"默写","kind":"write","q":"与“得志，与民由之”相对，孟子怎样写大丈夫志向不能实现时的做法？补全“不得志，____”。","ans":"独行其道","why":"把“与民”和“独”放在一起对照，就能记住要独自坚持正道。"},{"id":"v9a","cat":"文言","unit":"愚公移山","group":9,"sub":"释义","kind":"pick","q":"“且年九十”和“且焉置土石”里的“且”各是什么意思？","opts":["况且、将近","将近、况且","暂且、并且"],"ans":1,"why":"前一句交代愚公年龄，后一句又提出土石往哪里放的问题。"},{"id":"v9b","cat":"文言","unit":"愚公移山","group":9,"sub":"释义","kind":"pick","q":"“惩山北之塞”里的“惩”是什么意思？","opts":["苦于","警告","惩罚"],"ans":0,"why":"山挡住出路，愚公为此苦恼，接着才与家人商议。"},{"id":"v9c","cat":"文言","unit":"愚公移山","group":9,"sub":"释义","kind":"pick","q":"“寒暑易节，始一反焉”中，“易”是什么意思？","opts":["更替","容易","买卖"],"ans":0,"why":"寒来暑往，说的是季节变换。运输一趟要这么久，足见移山艰难。"},{"id":"v9d","cat":"文言","unit":"愚公移山","group":9,"sub":"释义","kind":"pick","q":"“甚矣，汝之不惠”中的“惠”是什么意思？","opts":["仁爱","恩惠","同“慧”，聪明"],"ans":2,"why":"智叟在嘲笑愚公的判断，认为他很不聪明。"},{"id":"v9e","cat":"文言","unit":"愚公移山","group":9,"sub":"释义","kind":"pick","q":"“何苦而不平”中的“苦”怎样解释？","opts":["辛苦劳累","担心","滋味苦涩"],"ans":1,"why":"愚公相信子孙无穷，山却不会增高，所以不愁移不平。"},{"id":"v9f","cat":"文言","unit":"愚公移山","group":9,"sub":"翻译","kind":"write","q":"用现代汉语翻译“寒暑易节，始一反焉”。","ans":"冬夏换季，才往返一次。","why":"“始”是才，“反”同“返”。翻译要写出运输所需时间很长。"},{"id":"v9g","cat":"文言","unit":"愚公移山","group":9,"sub":"翻译","kind":"write","q":"用现代汉语翻译“甚矣，汝之不惠”。","ans":"你也太不聪明了！","why":"把提前的“甚矣”放回后面来理解。“汝”是你，感叹语气要保留。"},{"id":"v9h","cat":"文言","unit":"愚公移山","group":9,"sub":"默写","kind":"write","q":"补出愚公打算移山的原因。“惩山北之塞，____，聚室而谋”。","ans":"出入之迂也","why":"“迂”表示绕远，写走之旁。句末还有“也”。"},{"id":"v9i","cat":"文言","unit":"愚公移山","group":9,"sub":"默写","kind":"write","q":"补出愚公反驳智叟时所作的对比。“____，____，何苦而不平？”","ans":"子子孙孙无穷匮也，而山不加增","why":"一边是后代无穷尽，一边是山不会增高。“匮”外面是三面框。"},{"id":"v10a","cat":"文言","unit":"周亚夫军细柳","group":10,"sub":"释义","kind":"pick","q":"“军细柳”“上自劳军”“至霸上及棘门军”中，三个“军”依次怎样解释？","opts":["军队、军营、驻军","驻军、军队、军营","军营、驻军、军队"],"ans":1,"why":"看搭配。驻扎在细柳，慰劳军队，到达军营。"},{"id":"v10b","cat":"文言","unit":"周亚夫军细柳","group":10,"sub":"释义","kind":"pick","q":"“已而之细柳军”中的“之”是什么意思？","opts":["到，往","代指将军","的"],"ans":0,"why":"“已而”表示不久。后面接目的地，句中需要一个表示前往的动词。"},{"id":"v10c","cat":"文言","unit":"周亚夫军细柳","group":10,"sub":"释义","kind":"pick","q":"“军士吏被甲”中的“被”怎样读、怎样讲？","opts":["bèi，被动标志","bèi，被子","pī，穿着"],"ans":2,"why":"“被”同“披”。铠甲是穿在身上的装备。"},{"id":"v10d","cat":"文言","unit":"周亚夫军细柳","group":10,"sub":"释义","kind":"pick","q":"“天子且至”里的“且”是什么意思？","opts":["尚且","况且","将要"],"ans":2,"why":"先行人员来通报，说明天子即将抵达。"},{"id":"v10e","cat":"文言","unit":"周亚夫军细柳","group":10,"sub":"释义","kind":"pick","q":"“曩者霸上、棘门军，若儿戏耳”中的“曩”是什么意思？","opts":["先前","将来","现在"],"ans":0,"why":"文帝离开细柳营后，回想先前去过的两处军营，用来做比较。"},{"id":"v10f","cat":"文言","unit":"周亚夫军细柳","group":10,"sub":"翻译","kind":"write","q":"用现代汉语翻译“于是天子乃按辔徐行”。","ans":"于是天子就控制住车马，慢慢前行。","why":"“按辔”是控制车马，“徐”是慢。天子也遵守了军营的规定。"},{"id":"v10g","cat":"文言","unit":"周亚夫军细柳","group":10,"sub":"翻译","kind":"write","q":"用现代汉语翻译“介胄之士不拜，请以军礼见”。","ans":"穿戴盔甲的将士不能行跪拜礼，请允许我用军礼拜见。","why":"“介胄”指盔甲，“拜”指行跪拜礼。“请”后面要补出说话人“我”。"},{"id":"v10h","cat":"文言","unit":"周亚夫军细柳","group":10,"sub":"默写","kind":"write","q":"根据守门都尉转述的军令补空。“军中闻将军令，____。”","ans":"不闻天子之诏","why":"对照“将军令”和“天子之诏”。“诏”左边是言字旁。"},{"id":"v10i","cat":"文言","unit":"周亚夫军细柳","group":10,"sub":"默写","kind":"write","q":"补出周亚夫请求以军礼拜见后，文帝的反应。“天子为动，____。”","ans":"改容式车","why":"“改容”写神态，“式车”写扶着车前横木俯身致敬。原文写“式”。"},{"id":"p1a","cat":"诗词","unit":"野望","group":1,"kind":"write","q":"王绩在《野望》中写秋日傍晚的树与山。补全“树树____，山山____”。","ans":"皆秋色，唯落晖","why":"“皆”和“唯”相对。夕阳的余光是“晖”，左边是日字旁。"},{"id":"p1b","cat":"诗词","unit":"野望","group":1,"kind":"write","q":"补出一幅归家图。“牧人驱犊返，____。”","ans":"猎马带禽归","why":"牧人与猎马相对，“禽”泛指猎获的鸟兽，结尾用“归”。"},{"id":"p1c","cat":"诗词","unit":"野望","group":1,"kind":"write","q":"前面有人驱牛、有人打猎归来，诗人自己却很孤独。补出“相顾无相识，____”。","ans":"长歌怀采薇","why":"“采薇”用了伯夷、叔齐的典故。“薇”是草字头。"},{"id":"p1d","cat":"诗词","unit":"野望","group":1,"kind":"pick","q":"“东皋薄暮望，徙倚欲何依”中的“徙倚”表现了怎样的动作？","opts":["快步回家","倚着栏杆","来回徘徊"],"ans":2,"why":"诗人一边来回走，一边问自己该归依何处，流露出彷徨。"},{"id":"p1e","cat":"诗词","unit":"野望","group":1,"kind":"pick","q":"写牧人和猎马归来，对表现诗人的心情有什么作用？","opts":["别人都有归处，更显自己孤独","暗示自己正在赶路回家","写自己想和牧人一起打猎"],"ans":0,"why":"联系尾联的“无相识”，热闹的归家图反衬出诗人的孤单。"},{"id":"p2a","cat":"诗词","unit":"黄鹤楼","group":2,"kind":"write","q":"崔颢登楼远望，江对面的树木清清楚楚。补出“____，芳草萋萋鹦鹉洲”。","ans":"晴川历历汉阳树","why":"“历历”写分明可见，与下句的“萋萋”相对。"},{"id":"p2b","cat":"诗词","unit":"黄鹤楼","group":2,"kind":"write","q":"补出诗人问起故乡之后的感叹。“日暮乡关何处是？____。”","ans":"烟波江上使人愁","why":"傍晚江面升起烟雾，视线由清晰转为迷蒙，落脚在“愁”。"},{"id":"p2c","cat":"诗词","unit":"黄鹤楼","group":2,"kind":"write","q":"补出写黄鹤已去、白云仍在的两句。“黄鹤____，白云____。”","ans":"一去不复返，千载空悠悠","why":"“复返”是再回来。“载”表示年，“悠悠”要写两次“悠”。"},{"id":"p2d","cat":"诗词","unit":"黄鹤楼","group":2,"kind":"pick","q":"“日暮乡关何处是”中的“乡关”指什么？","opts":["眼前的渡口","故乡","边塞的关口"],"ans":1,"why":"登高远眺却看不到家乡，末句的“愁”由此而来。"},{"id":"p2e","cat":"诗词","unit":"黄鹤楼","group":2,"kind":"pick","q":"“芳草萋萋鹦鹉洲”中，“萋萋”写出什么特点？","opts":["天气寒凉","心情凄苦","草木繁茂"],"ans":2,"why":"“萋”带草字头，写草长得茂盛。不要和“凄”混淆。"},{"id":"p3a","cat":"诗词","unit":"使至塞上","group":3,"kind":"write","q":"王维笔下，大漠烽烟向上，长河尽头夕阳将落。补全“大漠____，长河____”。","ans":"孤烟直，落日圆","why":"“直”和“圆”从形状上勾勒出开阔壮美的边塞景色。"},{"id":"p3b","cat":"诗词","unit":"使至塞上","group":3,"kind":"write","q":"诗人借随风飘飞的蓬草写出塞之感。补出“____，归雁入胡天”。","ans":"征蓬出汉塞","why":"“出”与“入”相对。“蓬”指蓬草，别误写成竹字头的“篷”。"},{"id":"p3c","cat":"诗词","unit":"使至塞上","group":3,"kind":"write","q":"在萧关遇到侦察骑兵，才知前线主将所在。补出“萧关逢候骑，____”。","ans":"都护在燕然","why":"“都护”是官名。“燕然”是山名，这里的“燕”读 yān。"},{"id":"p3d","cat":"诗词","unit":"使至塞上","group":3,"kind":"pick","q":"“征蓬出汉塞”中的“征蓬”寄托了诗人怎样的感受？","opts":["春耕已毕，悠闲自在","独自远行，身如飘蓬","归家在即，满心喜悦"],"ans":1,"why":"“征蓬”是飘飞的蓬草，联系“单车”可以体会远行的孤寂感。"},{"id":"p3e","cat":"诗词","unit":"使至塞上","group":3,"kind":"pick","q":"“长河落日圆”中的“长河”指哪条河？","opts":["黄河","长江","汉江"],"ans":0,"why":"联系出使边塞的路线。诗人把黄河横向铺开，与直立的孤烟相衬。"},{"id":"p4a","cat":"诗词","unit":"渡荆门送别","group":4,"kind":"write","q":"李白乘船出峡，眼前的群山渐渐消失。补全“山随____，江入____”。","ans":"平野尽，大荒流","why":"“尽”写山势消失在平野尽头，“流”写江水流向远方。"},{"id":"p4b","cat":"诗词","unit":"渡荆门送别","group":4,"kind":"write","q":"补出描写水中月影和天边云霞的对偶句。“月下____，云生____。”","ans":"飞天镜，结海楼","why":"把月影比作从天上飞来的明镜，把云霞想成海市蜃楼。"},{"id":"p4c","cat":"诗词","unit":"渡荆门送别","group":4,"kind":"write","q":"诗人把江水写得深情。补出“仍怜故乡水，____”。","ans":"万里送行舟","why":"是故乡的水一路相送。想清谁送谁，末二字就容易写对。"},{"id":"p4d","cat":"诗词","unit":"渡荆门送别","group":4,"kind":"pick","q":"“仍怜故乡水”的“怜”是什么意思？","opts":["喜爱","遗憾","怜悯"],"ans":0,"why":"长江水从故乡流来，诗人写自己对它的依恋。"},{"id":"p4e","cat":"诗词","unit":"渡荆门送别","group":4,"kind":"pick","q":"“山随平野尽”中的“随”为什么有动感？","opts":["山体忽然崩塌，变成平地","平野被江水淹没，山峰升高","船在前行，眼前的山势随之变化"],"ans":2,"why":"人在移动的船上，所见景物不断变化。一个“随”让人感到船正在行进。"},{"id":"p5a","cat":"诗词","unit":"钱塘湖春行","group":5,"kind":"write","q":"白居易写早春鸟儿忙碌的景象。补出“几处早莺____，谁家新燕____”。","ans":"争暖树，啄春泥","why":"莺抢向阳的树，燕啄泥筑巢。“啄”是口字旁。"},{"id":"p5b","cat":"诗词","unit":"钱塘湖春行","group":5,"kind":"write","q":"补出写花渐开、草初长的两句。“乱花____，浅草____。”","ans":"渐欲迷人眼，才能没马蹄","why":"“渐欲”“才能”点明时节。“没”读 mò，指草刚能遮住马蹄。"},{"id":"p5c","cat":"诗词","unit":"钱塘湖春行","group":5,"kind":"write","q":"诗人最喜爱湖东哪一处景色？补出“最爱湖东行不足，____”。","ans":"绿杨阴里白沙堤","why":"“阴”指树荫，诗句写“绿杨阴”。“堤”左边是土字旁。"},{"id":"p5d","cat":"诗词","unit":"钱塘湖春行","group":5,"kind":"pick","q":"把“几处早莺”换成“处处早莺”，会失去哪种意味？","opts":["深秋黄莺准备离开西湖","早春黄莺刚开始活跃，还不多见","初夏黄莺躲进密林，不再歌唱"],"ans":1,"why":"“几处”表明只有少数地方见到早莺，与“新燕”“浅草”一起点明早春。"},{"id":"p5e","cat":"诗词","unit":"钱塘湖春行","group":5,"kind":"pick","q":"“最爱湖东行不足”中的“行不足”是什么意思？","opts":["走不动了","总也游赏不够","道路不够宽"],"ans":1,"why":"“最爱”点明心情。正因为喜爱，诗人才舍不得结束这趟游赏。"},{"id":"p6a","cat":"诗词","unit":"庭中有奇树","group":6,"kind":"pick","q":"“攀条折其荣，将以遗所思”中，“遗”怎么读、怎么讲？","opts":["wèi，赠送","yí，遗失","yí，遗留"],"ans":0,"why":"主人公折下花，准备送给思念的人。“将以”后面省略了折下的花。"},{"id":"p6b","cat":"诗词","unit":"庭中有奇树","group":6,"kind":"pick","q":"“绿叶发华滋”中的“华”和“折其荣”的“荣”各指什么？","opts":["前者指枝条，后者指果实","前者指光彩，后者指树叶","两处都指花"],"ans":2,"why":"花开得繁盛，才引出攀枝折花的动作。首句写树，接着把视线落在花上。"},{"id":"p6c","cat":"诗词","unit":"庭中有奇树","group":6,"kind":"pick","q":"“馨香盈怀袖”里的“盈”是什么意思？","opts":["溢出后消散","轻轻掠过","充满"],"ans":2,"why":"花香充满衣襟和袖子，仿佛能感到主人公把花久久拿在手里。"},{"id":"p6d","cat":"诗词","unit":"庭中有奇树","group":6,"kind":"pick","q":"“路远莫致之”中的“致”指什么？","opts":["送达","表达","招致"],"ans":0,"why":"路途太远，折下的花送不到对方手中。思念也就更难排解。"},{"id":"p6e","cat":"诗词","unit":"庭中有奇树","group":6,"kind":"pick","q":"“但感别经时”的“经时”该怎样理解？","opts":["刚刚分别","已经过了很久","恰好到时候"],"ans":1,"why":"花本身不算贵重，真正让人感慨的是分别已久。"},{"id":"p6f","cat":"诗词","unit":"庭中有奇树","group":6,"kind":"write","q":"补出主人公攀枝折花的用意。“攀条折其荣，____。”","ans":"将以遗所思","why":"“遗”在这里读 wèi，表示赠送。不要把它写成“为”。"},{"id":"p6g","cat":"诗词","unit":"庭中有奇树","group":6,"kind":"write","q":"花香满袖却无法送达。补出“____，路远莫致之”。","ans":"馨香盈怀袖","why":"“馨”下面是“香”，“盈”下面是“皿”。"},{"id":"p6h","cat":"诗词","unit":"庭中有奇树","group":6,"kind":"write","q":"补出结尾的自问自答。“此物何足贵？____。”","ans":"但感别经时","why":"“但”是只。末句点出思念源自长久的离别。"},{"id":"p7a","cat":"诗词","unit":"龟虽寿","group":7,"kind":"write","q":"补出曹操用老马自比的名句。“老骥____，志在____。”","ans":"伏枥，千里","why":"“骥”指好马，“枥”指马槽，左边是木字旁。"},{"id":"p7b","cat":"诗词","unit":"龟虽寿","group":7,"kind":"write","q":"补出接着老马形象写人的两句。“烈士暮年，____。”","ans":"壮心不已","why":"“已”是停止。“不已”写雄心仍在，别误写成“己”。"},{"id":"p7c","cat":"诗词","unit":"龟虽寿","group":7,"kind":"write","q":"补出曹操写调养身心的一句。“养怡之福，____。”","ans":"可得永年","why":"“永年”指长寿。“养怡”连着记，提醒自己调养身心。"},{"id":"p7d","cat":"诗词","unit":"龟虽寿","group":7,"kind":"pick","q":"“烈士暮年”中的“烈士”具体指谁？","opts":["有气节、有远大抱负的人","刚刚出征的少年","已经战死的将士"],"ans":0,"why":"题中人在暮年仍有壮志。联系上下文，不能直接套用今天常见的词义。"},{"id":"p7e","cat":"诗词","unit":"龟虽寿","group":7,"kind":"pick","q":"“神龟虽寿，犹有竟时”里的“竟”是什么意思？","opts":["竟然","终结","究竟"],"ans":1,"why":"“虽”和“犹”呼应，即使寿命长，也会有走到尽头的一天。"},{"id":"p8a","cat":"诗词","unit":"赠从弟（其二）","group":8,"kind":"write","q":"刘桢借呼啸的风衬出松枝的刚强。补出“风声____，松枝____！”","ans":"一何盛，一何劲","why":"两个“一何”都表示多么。“盛”写风势强，“劲”读 jìng，写松枝坚韧。"},{"id":"p8b","cat":"诗词","unit":"赠从弟（其二）","group":8,"kind":"write","q":"补出写松柏经受冰霜考验的两句。“冰霜____，终岁____。”","ans":"正惨凄，常端正","why":"“惨凄”写严寒。留心“惨凄”的字序，末句的“常”也别写成“长”。"},{"id":"p8c","cat":"诗词","unit":"赠从弟（其二）","group":8,"kind":"write","q":"诗末设问，点出松柏坚贞的品性。补全“岂不____？____。”","ans":"罹凝寒，松柏有本性","why":"“罹”表示遭受，读 lí。松柏也经历严寒，之所以挺立，靠的是本性。"},{"id":"p8d","cat":"诗词","unit":"赠从弟（其二）","group":8,"kind":"pick","q":"“亭亭山上松，瑟瑟谷中风”中，两个叠词分别突出什么？","opts":["松树的数量和山谷的深度","松针的颜色和风刮的方向","松树的姿态和风吹的声音"],"ans":2,"why":"“亭亭”让人看见松树挺拔的样子，“瑟瑟”让人听到谷中风声。"},{"id":"p8e","cat":"诗词","unit":"赠从弟（其二）","group":8,"kind":"pick","q":"刘桢写松柏经受严寒仍然挺立，想借此勉励堂弟什么？","opts":["隐居山谷，躲开一切困难","等到天气转暖再出门求学","在逆境中保持坚贞的品格"],"ans":2,"why":"末句点明松柏自有本性。诗人借物言志，也把期望寄托在松柏上。"},{"id":"p9a","cat":"诗词","unit":"梁甫行","group":9,"kind":"write","q":"曹植写各地气候不同，引出边海百姓的遭遇。补全“八方____，千里____”。","ans":"各异气，殊风雨","why":"“异”和“殊”都表示不同。上句写气候，下句具体写风雨。"},{"id":"p9b","cat":"诗词","unit":"梁甫行","group":9,"kind":"write","q":"补出感叹海边百姓生活艰难、栖身荒野的两句。“____，寄身于草野。”","ans":"剧哉边海民","why":"感叹放在开头。“剧哉”写艰难，后面按“边海民”的次序写。"},{"id":"p9c","cat":"诗词","unit":"梁甫行","group":9,"kind":"write","q":"用狐兔出没来写家园荒凉。补全“柴门何萧条，____”。","ans":"狐兔翔我宇","why":"“翔”在这里写狐兔自在地走动。“宇”指房屋。"},{"id":"p9d","cat":"诗词","unit":"梁甫行","group":9,"kind":"pick","q":"“妻子象禽兽，行止依林阻”中的“妻子”指哪些人？","opts":["妻子和儿女","妻子和姐妹","只指妻子"],"ans":0,"why":"古汉语中“妻”和“子”可分别指妻子、儿女，写一家人靠山林藏身。"},{"id":"p9e","cat":"诗词","unit":"梁甫行","group":9,"kind":"pick","q":"结尾写“狐兔翔我宇”，为什么令人难过？","opts":["狐兔飞上屋顶，说明风力很强","野兽自在出入，反衬住处已荒无人烟","家中养着狐兔，百姓却卖不掉"],"ans":1,"why":"联系前文百姓寄身草野，再看本应住人的房屋，荒凉感就更强了。"},{"id":"p10a","cat":"诗词","unit":"渔家傲","group":10,"kind":"write","q":"李清照笔下，黎明时海天相接，船帆飞舞。补全“天接____，星河____”。","ans":"云涛连晓雾，欲转千帆舞","why":"“接”和“连”把天空、云涛、晨雾连成一片。“晓”写清晨，“帆”写船帆。"},{"id":"p10b","cat":"诗词","unit":"渔家傲","group":10,"kind":"write","q":"词人在梦中向天帝诉说困境。补全“我报路长嗟日暮，____”。","ans":"学诗谩有惊人句","why":"“谩”在这里是空、徒然，默写时用言字旁。"},{"id":"p10c","cat":"诗词","unit":"渔家傲","group":10,"kind":"write","q":"补出词末让风把小船送往仙山的愿望。“九万里风鹏正举。风休住，____！”","ans":"蓬舟吹取三山去","why":"“蓬舟”指像蓬草一样轻快的小船。“蓬”写草字头。"},{"id":"p10d","cat":"诗词","unit":"渔家傲","group":10,"kind":"pick","q":"“殷勤问我归何处”和“我报路长嗟日暮”怎样接续？","opts":["天帝向词人报信，词人沉默","词人自问自答，天帝没有开口","天帝恳切发问，词人作答"],"ans":2,"why":"“报”在这里表示回答。上片以问收尾，下片用回答接过话头。"},{"id":"p10e","cat":"诗词","unit":"渔家傲","group":10,"kind":"pick","q":"“学诗谩有惊人句”里的“谩”流露出什么心情？","opts":["初学写诗时的得意","有才华却难以施展的感慨","忘记诗句后的惭愧"],"ans":1,"why":"把“谩有”换成“空有”来体会。即使写得出好诗，也难以实现自己的抱负。"},{"id":"p11a","cat":"诗词","unit":"如梦令","group":11,"kind":"pick","q":"误入荷花丛后，词人连说“争渡，争渡”。按课文注释，她在做什么？","opts":["奋力划船，想从荷花丛中出去","和别的船比赛谁先到岸","在渡口争着登船"],"ans":0,"why":"她已在归舟上，只是误入花丛。连续两个短句读起来很急促。"},{"id":"p11b","cat":"诗词","unit":"如梦令","group":11,"kind":"pick","q":"“常记溪亭日暮”中的“日暮”指什么时候？","opts":["傍晚","中午","清晨"],"ans":0,"why":"太阳快落山了，与后面的“晚回舟”在时间上相互照应。"},{"id":"p11c","cat":"诗词","unit":"如梦令","group":11,"kind":"pick","q":"“沉醉不知归路”中的“沉醉”怎样理解？","opts":["沉入水底","坐在船上睡熟了","酒喝得很醉"],"ans":2,"why":"下句写船驶错了方向，正好接上前面醉得认不清归路的情形。"},{"id":"p11d","cat":"诗词","unit":"如梦令","group":11,"kind":"pick","q":"“兴尽晚回舟”的“兴尽”是什么意思？","opts":["正要开始游玩","已经玩得尽兴","突然觉得很扫兴"],"ans":1,"why":"从白天游玩到日暮，尽兴之后才晚归。全词回忆的是一次快乐的游赏。"},{"id":"p11e","cat":"诗词","unit":"如梦令","group":11,"kind":"pick","q":"“误入藕花深处”的“藕花”是什么花？","opts":["芦花","荷花","桃花"],"ans":1,"why":"藕是荷的地下茎，想到莲藕就能记住这处花名。"},{"id":"p11f","cat":"诗词","unit":"如梦令","group":11,"kind":"write","q":"补出词人回忆溪亭醉游的开头。“常记____，沉醉____。”","ans":"溪亭日暮，不知归路","why":"“暮”写傍晚，下部是“日”。“归路”与下一句的“回舟”相接。"},{"id":"p11g","cat":"诗词","unit":"如梦令","group":11,"kind":"write","q":"词人尽兴回船，却把船划到了哪里？补出“兴尽晚回舟，____”。","ans":"误入藕花深处","why":"“误”点明走错方向。“藕”是草字头，下面左边是“耒”。"},{"id":"p11h","cat":"诗词","unit":"如梦令","group":11,"kind":"write","q":"补出划船时意外惊动水鸟的句子。“争渡，争渡，____。”","ans":"惊起一滩鸥鹭","why":"“滩”是三点水，写水边沙滩。“鸥”和“鹭”都带“鸟”。"},{"id":"p12a","cat":"诗词","unit":"春望","group":12,"kind":"write","q":"杜甫用春天的草木写长安陷落后的荒凉。补出“国破____，城春____”。","ans":"山河在，草木深","why":"“山河在”与“国破”相对。草木丛生，暗示城中人烟稀少。"},{"id":"p12b","cat":"诗词","unit":"春望","group":12,"kind":"write","q":"补出花鸟牵动诗人忧时伤别之情的两句。“感时____，恨别____。”","ans":"花溅泪，鸟惊心","why":"把“感时”和“恨别”、“花”和“鸟”、“溅泪”和“惊心”一一对应。"},{"id":"p12c","cat":"诗词","unit":"春望","group":12,"kind":"write","q":"战乱中，家信格外珍贵。补出“烽火____，家书____”。","ans":"连三月，抵万金","why":"“烽”左边是火字旁。“抵”是相当于，左边是提手旁。"},{"id":"p12d","cat":"诗词","unit":"春望","group":12,"kind":"pick","q":"“白头搔更短，浑欲不胜簪”中，“不胜簪”说明什么？","opts":["头发稀少，快要连簪子也插不住了","簪子折断了，再也不能用","簪子太贵，诗人买不起"],"ans":0,"why":"“胜”在这里表示承受得住。诗人用搔头的动作和稀疏的白发写愁苦。"},{"id":"p12e","cat":"诗词","unit":"春望","group":12,"kind":"pick","q":"“家书抵万金”为什么用“万金”来写一封信？","opts":["说明当时写信用的纸十分昂贵","说明家人寄来了一大笔钱","夸张地突出战乱中家人消息的珍贵"],"ans":2,"why":"前一句写战火延续，音信难通。“万金”让人感到诗人多么盼望家人平安。"},{"id":"p13a","cat":"诗词","unit":"雁门太守行","group":13,"kind":"write","q":"李贺以浓重的黑色和耀眼的金色，写敌军压境、守军严阵以待。补全“黑云____，甲光____”。","ans":"压城城欲摧，向日金鳞开","why":"上句连写两个“城”。“鳞”是鱼字旁，写铠甲在阳光下闪亮的样子。"},{"id":"p13b","cat":"诗词","unit":"雁门太守行","group":13,"kind":"write","q":"补出从号角声转到战场夜色的两句。“角声满天秋色里，____。”","ans":"塞上燕脂凝夜紫","why":"“燕脂”表示深红色，课文用“燕”。“凝”写凝结，左边是两点水。"},{"id":"p13c","cat":"诗词","unit":"雁门太守行","group":13,"kind":"write","q":"将士决心报答君主的知遇之恩。补出“报君____，提携____”。","ans":"黄金台上意，玉龙为君死","why":"“黄金台”用燕昭王招揽人才的典故。“玉龙”指宝剑。"},{"id":"p13d","cat":"诗词","unit":"雁门太守行","group":13,"kind":"pick","q":"“半卷红旗临易水，霜重鼓寒声不起”中，“声不起”指什么？","opts":["将士被吓得不敢说话","士兵不懂怎样击鼓","霜重天寒，鼓声低沉，响不起来"],"ans":2,"why":"看“鼓寒”二字，写的是战鼓受寒后的声音。“不起”更显行军环境艰苦。"},{"id":"p13e","cat":"诗词","unit":"雁门太守行","group":13,"kind":"pick","q":"结尾“报君黄金台上意”引用黄金台的典故，主要想表达什么？","opts":["将士感激君主赏识，决心以身报国","将士打算回乡寻找黄金","将士准备修建一座新城"],"ans":0,"why":"联系下句的“为君死”，可见将士要用实际行动报答君主的知遇之恩。"},{"id":"p14a","cat":"诗词","unit":"赤壁","group":14,"kind":"write","q":"杜牧由一件埋在沙里的兵器想起往事。补全“折戟____，自将____”。","ans":"沉沙铁未销，磨洗认前朝","why":"“戟”是古代兵器。“销”指销蚀，用金字旁，不能写成“消”。"},{"id":"p14b","cat":"诗词","unit":"赤壁","group":14,"kind":"write","q":"诗人设想当年风向未能帮助周瑜。补出“____，铜雀春深锁二乔”。","ans":"东风不与周郎便","why":"“与”表示给予，“便”指便利条件。别漏掉表示否定的“不”。"},{"id":"p14c","cat":"诗词","unit":"赤壁","group":14,"kind":"write","q":"诗人借两位女子的命运暗示假想中的战局。补出“东风不与周郎便，____”。","ans":"铜雀春深锁二乔","why":"“铜雀”指铜雀台。一个“锁”字写出失去自由的处境。"},{"id":"p14d","cat":"诗词","unit":"赤壁","group":14,"kind":"pick","q":"“自将磨洗认前朝”中，“将”是什么意思？","opts":["率领","拿，取","将要"],"ans":1,"why":"诗人亲自拿起折戟，打磨清洗后辨认它所属的年代。按动作顺序来理解。"},{"id":"p14e","cat":"诗词","unit":"赤壁","group":14,"kind":"pick","q":"怎样理解“东风不与周郎便，铜雀春深锁二乔”？","opts":["假如没有东风相助，东吴可能战败","二乔在赤壁之战后确实被关进铜雀台","周瑜不愿借助东风，主动放弃作战"],"ans":0,"why":"这里是反向设想。用二乔可能遭遇的命运，暗示战争结局也可能改写。"},{"id":"w1a","cat":"字词","unit":"第1课 · 消息二则","kind":"pick","q":"“锐不可当”中的“当”读什么？","opts":["dàng","dāng","dǎng"],"ans":1,"why":"这里的“当”指抵挡，读一声。想一想“势不可当”，两处的“当”同音。","group":1},{"id":"w1b","cat":"字词","unit":"第1课 · 消息二则","kind":"pick","q":"哪个词表示军队被打垮后撤退，字形也正确？","opts":["愦退","溃褪","溃退"],"ans":2,"why":"“溃”有崩散的意思，“退”表示后撤。“褪”常用于颜色变淡。","group":1},{"id":"w1c","cat":"字词","unit":"第1课 · 消息二则","kind":"pick","q":"旧木栅栏一碰就倒。用哪个成语最能写出洪水冲垮它时的强大威力？","opts":["风平浪静","摧枯拉朽","坚不可摧"],"ans":1,"why":"把栅栏比作枯枝朽木，一下就被冲垮了。“坚不可摧”会把意思说反。","group":1},{"id":"w2a","cat":"字词","unit":"第2课 · 中国人首次进入自己的空间站","kind":"pick","q":"“机械”中的“械”读什么？","opts":["xiè","jiè","xié"],"ans":0,"why":"“机械”和“器械”里的“械”都读 xiè。右边的“戒”可以帮着记形，读音却不同。","group":2},{"id":"w2b","cat":"字词","unit":"第2课 · 中国人首次进入自己的空间站","kind":"pick","q":"空间站的对接技术取得了 guān jiàn 性突破。空缺的词应该怎样写？","opts":["关健","关键","关建"],"ans":1,"why":"记住“琴键、按键、关键”里的“键”都写金字旁。“健康”才用单人旁。","group":2},{"id":"w2c","cat":"字词","unit":"第2课 · 中国人首次进入自己的空间站","kind":"pick","q":"哪一个词能准确表示航天员进入空间站后，在那里停留一段时间？","opts":["驻留","获悉","启航"],"ans":0,"why":"“驻”有停下的意思。题目问到达后留下来的这段时间，“获悉”表示得到消息。","group":2},{"id":"w3a","cat":"字词","unit":"第3课 · 首届诺贝尔奖颁发","kind":"pick","q":"“仲裁”中的“仲”读什么？","opts":["zhòng","zhōng","chòng"],"ans":0,"why":"“仲”读第四声。记住“仲夏”的“仲”，它们的读音相同。","group":3},{"id":"w3b","cat":"字词","unit":"第3课 · 首届诺贝尔奖颁发","kind":"pick","q":"哪一个词可以填进“校长为获奖同学____证书”？","opts":["颂发","颁发","班发"],"ans":1,"why":"“颁发”常搭配奖章、证书。“颁”的左边是“分”，可以联想把奖品分发给获奖者。","group":3},{"id":"w3c","cat":"字词","unit":"第3课 · 首届诺贝尔奖颁发","kind":"pick","q":"这位科学家取得了许多有价值的成果。用哪个词补全“他在化学领域颇有____”？","opts":["遗嘱","巨额","建树"],"ans":2,"why":"“颇有建树”说的是取得了不少成就。“巨额”常用来形容钱的数量大。","group":3},{"id":"w4a","cat":"字词","unit":"第4课 · “飞天”凌空","kind":"pick","q":"“翘首”中的“翘”读什么？","opts":["qiáo","qiào","qiǎo"],"ans":0,"why":"“翘首”就是抬起头，读 qiáo。说“一头翘起来了”时常读 qiào。","group":4},{"id":"w4b","cat":"字词","unit":"第4课 · “飞天”凌空","kind":"pick","q":"哪一个成语的字形完全正确？","opts":["眼花辽乱","眼花缭烂","眼花缭乱"],"ans":2,"why":"“缭”带绞丝旁，能让人联想到丝线交错缠绕。事物太多，看得人眼都花了。","group":4},{"id":"w4c","cat":"字词","unit":"第4课 · “飞天”凌空","kind":"pick","q":"跳水运动员腾空的一刻，全场安静得连呼吸声都听不见。哪个词最贴切？","opts":["屏息敛声","议论纷纷","如梦初醒"],"ans":0,"why":"“屏”指暂时抑止，“敛”指收住。这里写的是观众紧张专注，不出声的样子。","group":4},{"id":"w5a","cat":"字词","unit":"第5课 · 一着惊海天","kind":"pick","q":"“镌刻”中的“镌”读什么？","opts":["juàn","juǎn","juān"],"ans":2,"why":"“镌”读第一声，意思是雕刻。可以想象用金属刻刀刻字，记住金字旁。","group":5},{"id":"w5b","cat":"字词","unit":"第5课 · 一着惊海天","kind":"pick","q":"表示“十分熟练”的 xián shú，应该怎样写？","opts":["娴熟","娴孰","弦熟"],"ans":0,"why":"“娴”本身就有熟练的意思。“熟”下面有四点，“弦”可以指琴弦。","group":5},{"id":"w5c","cat":"字词","unit":"第5课 · 一着惊海天","kind":"pick","q":"设计师为解决难题，多年用尽心力，反复推演方案。哪个成语最能突出他费尽心思？","opts":["殚精竭虑","白手起家","轻而易举"],"ans":0,"why":"“殚”和“竭”都有用尽的意思。“白手起家”突出起步时缺少条件。","group":5},{"id":"w6a","cat":"字词","unit":"第6课 · 国行公祭","kind":"pick","q":"“篡改”中的“篡”读什么？","opts":["chuàn","cuàn","zuǎn"],"ans":1,"why":"“篡”读 cuàn。“篡改”常用于指有人故意改动历史、原文等，带有贬义。","group":6},{"id":"w6b","cat":"字词","unit":"第6课 · 国行公祭","kind":"pick","q":"哪一个成语的字形正确，能形容悲惨到了极点？","opts":["惨决人寰","惨绝人寰","惨绝人环"],"ans":1,"why":"“人寰”指人世间。记住宝盖头下面有个“罒”，别写成圆环的“环”。","group":6},{"id":"w6c","cat":"字词","unit":"第6课 · 国行公祭","kind":"pick","q":"纪念馆里的一段发言唤醒了对历史漠不关心的人。哪个成语最能突出这种作用？","opts":["震耳欲聋","鸦雀无声","振聋发聩"],"ans":2,"why":"“振聋发聩”强调让糊涂或麻木的人醒悟。“震耳欲聋”强调声音特别响。","group":6},{"id":"w7a","cat":"字词","unit":"第7课 · 藤野先生","kind":"pick","q":"“绯红”中的“绯”读什么？","opts":["fēi","fěi","fèi"],"ans":0,"why":"“绯”指红色，读音和右边的“非”相同。别把它读成“诽谤”的“诽”。","group":7},{"id":"w7b","cat":"字词","unit":"第7课 · 藤野先生","kind":"pick","q":"哪个成语表示“一直没有一点儿消息”，字形也正确？","opts":["沓无消息","杳无消希","杳无消息"],"ans":2,"why":"“杳”上木下日，可以想象太阳落到树木下，看不见踪影。读 yǎo。","group":7},{"id":"w7c","cat":"字词","unit":"第7课 · 藤野先生","kind":"pick","q":"小林朗读时，声音忽高忽低，停顿和转折都很自然。哪个词最合适？","opts":["油光可鉴","深恶痛疾","抑扬顿挫"],"ans":2,"why":"“抑扬”写声音的高低变化，“顿挫”写停顿和转折。","group":7},{"id":"w8a","cat":"字词","unit":"第8课 · 回忆鲁迅先生","kind":"pick","q":"“校对”中的“校”读什么？","opts":["jiào","xiào","jiāo"],"ans":0,"why":"这里指核对文字，读 jiào。“学校”的“校”才读 xiào。","group":8},{"id":"w8b","cat":"字词","unit":"第8课 · 回忆鲁迅先生","kind":"pick","q":"做事马虎，不够认真。哪个词的写法正确？","opts":["草帅","草率","草摔"],"ans":1,"why":"“草率”的“率”读 shuài，也用在“率先”中。元帅的“帅”没有这个意思。","group":8},{"id":"w8c","cat":"字词","unit":"第8课 · 回忆鲁迅先生","kind":"pick","q":"听完建议，他摇摇头说“这个办法不对”。哪个词最能表示他的态度？","opts":["不以为意","深信不疑","不以为然"],"ans":2,"why":"“然”在这里是“对”的意思。“不以为然”表示不赞同，“不以为意”表示没放在心上。","group":8},{"id":"w9a","cat":"字词","unit":"第9课 · 天上有颗“南仁东星”","kind":"pick","q":"“潜质”中的“潜”读什么？","opts":["qiǎn","qián","qiān"],"ans":1,"why":"“潜质”是还没有充分表现出来的素质。和“潜水”“潜力”一样，“潜”读第二声。","group":9},{"id":"w9b","cat":"字词","unit":"第9课 · 天上有颗“南仁东星”","kind":"pick","q":"露营时，大家围着火堆唱歌。这种火堆叫 gōu huǒ，哪个写法正确？","opts":["沟火","钩火","篝火"],"ans":2,"why":"“篝”原来指竹笼。想象把火放进笼子里保护起来，就能记住竹字头。","group":9},{"id":"w9c","cat":"字词","unit":"第9课 · 天上有颗“南仁东星”","kind":"pick","q":"看见眼前这座巨大的望远镜，小勇惊得瞪大双眼，一句话也说不出。选哪个成语？","opts":["一览无余","瞠目结舌","严丝合缝"],"ans":1,"why":"“瞠目”是瞪着眼睛，“结舌”是说不出话来。两个动作正好对应题干。","group":9},{"id":"w10a","cat":"字词","unit":"第10课 · 美丽的颜色","kind":"pick","q":"“骤雨”中的“骤”读什么？","opts":["zhòu","zòu","jù"],"ans":0,"why":"“骤”读 zhòu，表示急速或突然。想一想“气温骤降”的“骤”。","group":10},{"id":"w10b","cat":"字词","unit":"第10课 · 美丽的颜色","kind":"pick","q":"用哪个词形容房间里空气干燥、温度又高，字形和意思都对？","opts":["燥热","躁热","噪热"],"ans":0,"why":"干燥用火字旁，急躁用足字旁，噪声用口字旁。题中说的是空气。","group":10},{"id":"w10c","cat":"字词","unit":"第10课 · 美丽的颜色","kind":"pick","q":"老师微笑着，温和地指出实验中的问题。哪一个成语最能写出老师的神情？","opts":["筋疲力尽","和颜悦色","目瞪口呆"],"ans":1,"why":"“颜”和“色”在这里都跟脸上的神情有关，和“微笑”“温和”相呼应。","group":10},{"id":"w15a","cat":"字词","unit":"第15课 · 背影","kind":"pick","q":"“狼藉”中的“藉”读什么？","opts":["jiè","jí","jì"],"ans":1,"why":"“狼藉”形容乱七八糟，“藉”读 jí。“慰藉”表示安慰，这时读 jiè。","group":15},{"id":"w15b","cat":"字词","unit":"第15课 · 背影","kind":"pick","q":"下列表示“细小而零碎”的词，写法正确的是哪一个？","opts":["锁屑","琐削","琐屑"],"ans":2,"why":"“琐”可以和“烦琐”一起记，“屑”可以联想细小的纸屑。","group":15},{"id":"w15c","cat":"字词","unit":"第15课 · 背影","kind":"pick","q":"看见父亲留下的旧物，往事涌上心头，他不禁流下眼泪。哪个词最能概括这种感受？","opts":["赏心悦目","触目伤怀","满心欢喜"],"ans":1,"why":"“触目”是眼睛看到，“伤怀”是心里悲伤。旧物引起伤感，正合词义。","group":15},{"id":"w16a","cat":"字词","unit":"第16课 · 白杨礼赞","kind":"pick","q":"“倔强”中的“强”读什么？","opts":["qiáng","jiàng","qiǎng"],"ans":1,"why":"“倔强”读 jué jiàng。说人很强大读 qiáng，说勉强自己读 qiǎng。","group":16},{"id":"w16b","cat":"字词","unit":"第16课 · 白杨礼赞","kind":"pick","q":"哪一个成语可以形容平原像磨刀石那样平坦，字形也正确？","opts":["坦荡如砥","坦荡如底","袒荡如砥"],"ans":0,"why":"“砥”读 dǐ，指细的磨刀石。想一想石头的材质，就知道要写石字旁。","group":16},{"id":"w16c","cat":"字词","unit":"第16课 · 白杨礼赞","kind":"pick","q":"冬夜风雪交加，白杨仍直挺挺地站在路旁。哪个词最能赞扬它的坚韧？","opts":["不折不挠","恹恹欲睡","妙手偶得"],"ans":0,"why":"“折”和“挠”在这里都指弯曲，比喻面对困难不屈服。","group":16},{"id":"w17a","cat":"字词","unit":"第17课 · 散文二篇","kind":"pick","q":"“濒临”中的“濒”读什么？","opts":["pín","bīn","bǐn"],"ans":1,"why":"“濒”读 bīn，表示靠近。“濒临灭绝”指接近灭绝，别按右边的“频”来读。","group":17},{"id":"w17b","cat":"字词","unit":"第17课 · 散文二篇","kind":"pick","q":"“花瓣一片片落下，枝头的花渐渐 diāo xiè 了。”哪个词写对了？","opts":["凋谢","雕谢","调谢"],"ans":0,"why":"花木枯萎用“凋”，是两点水。可以和“凋零”放在一起记。","group":17},{"id":"w17c","cat":"字词","unit":"第17课 · 散文二篇","kind":"pick","q":"护林员赶来后，很快____了火势的蔓延。填哪个词最合适？","opts":["洗涤","繁殖","遏制"],"ans":2,"why":"“遏制”表示阻止、控制，常搭配不希望继续发展的势头。","group":17},{"id":"w18a","cat":"字词","unit":"第18课 · 昆明的雨","kind":"pick","q":"“鲜腴”中的“腴”读什么？","opts":["yù","yú","yǔ"],"ans":1,"why":"“腴”读 yú，带有丰满的意思。说食物“鲜腴”，能让人想到它鲜美丰润的口感。","group":18},{"id":"w18b","cat":"字词","unit":"第18课 · 昆明的雨","kind":"pick","q":"“院墙外的叶子 mì zā zā 地挤在一起。”哪个写法正确？","opts":["密砸砸","密匝匝","蜜匝匝"],"ans":1,"why":"“密”指紧密。“匝”里面是“巾”，读 zā，整个词写出了叶子挤得很密的样子。","group":18},{"id":"w18c","cat":"字词","unit":"第18课 · 昆明的雨","kind":"pick","q":"远处的山一座接一座，一直延伸到天边。哪个词最适合形容山势？","opts":["戛然而止","零零星星","连绵不断"],"ans":2,"why":"“一座接一座”说明连着没有断开。“零零星星”强调少而分散。","group":18},{"id":"w19a","cat":"字词","unit":"第19课 · 中国石拱桥","kind":"pick","q":"“记载”中的“载”读什么？","opts":["zǎi","zài","zāi"],"ans":0,"why":"“记载”“刊载”都与记录有关，读 zǎi。表示运送的“装载”读 zài。","group":19},{"id":"w19b","cat":"字词","unit":"第19课 · 中国石拱桥","kind":"pick","q":"“支撑桥身的 qiáo dūn 很牢固。”哪个词写对了？","opts":["桥敦","桥蹲","桥墩"],"ans":2,"why":"“墩”常指厚实的土堆或石砌物，记住提土旁。“蹲”写的是人的动作。","group":19},{"id":"w19c","cat":"字词","unit":"第19课 · 中国石拱桥","kind":"pick","q":"石狮子雕得像真的一样，连卷曲的鬃毛都清晰可见。哪个词最能突出它逼真的样子？","opts":["交头接耳","古色古香","惟妙惟肖"],"ans":2,"why":"“肖”读 xiào，有相像的意思。“惟妙惟肖”尤其强调描写或模仿得逼真。","group":19},{"id":"w20a","cat":"字词","unit":"第20课 · 苏州园林","kind":"pick","q":"“丘壑”中的“壑”读什么？","opts":["huò","hè","gǔ"],"ans":1,"why":"“壑”指山沟，读 hè。和“沟壑”“千沟万壑”连起来读，更容易记住。","group":20},{"id":"w20b","cat":"字词","unit":"第20课 · 苏州园林","kind":"pick","q":"“他反复 zhēn zhuó 亭子的位置。”哪个词的字形正确？","opts":["斟酌","斟灼","斟啄"],"ans":0,"why":"“酌”的左边是“酉”，本来跟酒有关。“斟酌”在这里指反复考虑。","group":20},{"id":"w20c","cat":"字词","unit":"第20课 · 苏州园林","kind":"pick","q":"设计者把低洼处改成池塘，在原有的土坡上修了亭子。这体现了哪种做法？","opts":["千篇一律","照搬照抄","因地制宜"],"ans":2,"why":"“因”指根据，“宜”指合适。池塘和亭子的位置都是依照当地地形安排的。","group":20},{"id":"w21a","cat":"字词","unit":"第21课 · 人民英雄永垂不朽","kind":"pick","q":"“天堑”中的“堑”读什么？","opts":["qiàn","zhǎn","jiàn"],"ans":0,"why":"“堑”读 qiàn，指沟。“天堑”比喻难以越过的天然屏障。别照着上面的“斩”读。","group":21},{"id":"w21b","cat":"字词","unit":"第21课 · 人民英雄永垂不朽","kind":"pick","q":"“队员们怀着敬意 zhān yǎng 纪念碑。”哪个词的字形正确？","opts":["赡仰","瞻昂","瞻仰"],"ans":2,"why":"“瞻”带目字旁，跟看有关，“仰”是向上看。“瞻仰”还含有恭敬的意味。","group":21},{"id":"w21c","cat":"字词","unit":"第21课 · 人民英雄永垂不朽","kind":"pick","q":"讲解员声音高亢，情绪激动，讲得大家热血沸腾。哪个词最适合形容他的语调？","opts":["有气无力","慷慨激昂","低声细语"],"ans":1,"why":"“慷慨”在这里指情绪激动，“激昂”指情绪、语调等激动昂扬。","group":21},{"id":"w22a","cat":"字词","unit":"第22课 · 梦回繁华","kind":"pick","q":"“遒劲”中的“劲”读什么？","opts":["jìng","jìn","jīng"],"ans":0,"why":"“遒劲”读 qiú jìng，形容笔力等强劲有力。说“使劲”时，“劲”读 jìn。","group":22},{"id":"w22b","cat":"字词","unit":"第22课 · 梦回繁华","kind":"pick","q":"“来参观画展的人 luò yì bù jué。”哪个成语写得正确？","opts":["络译不绝","洛绎不绝","络绎不绝"],"ans":2,"why":"“络”和“绎”都是绞丝旁。可以把接连不断的人流想象成一根长长的丝线。","group":22},{"id":"w22c","cat":"字词","unit":"第22课 · 梦回繁华","kind":"pick","q":"赶集的人挤满了桥面，肩膀挨着肩膀，脚尖几乎碰到前面人的脚后跟。选哪个成语？","opts":["长途跋涉","春寒料峭","摩肩接踵"],"ans":2,"why":"“摩肩”说的是肩膀相碰，“踵”是脚后跟。两个细节一起写出人多拥挤。","group":22},{"id":"b1","cat":"名著","unit":"《红星照耀中国》","kind":"pick","q":"哪位记者带着采访本去了中国西北，写下这本书？","ans":1,"why":"记住作者的身份，才好理解这部纪实作品的写作方式。","opts":["罗广斌","埃德加·斯诺","杨益言"]},{"id":"b2","cat":"名著","unit":"《红星照耀中国》","kind":"pick","q":"斯诺注意到彭德怀的一件背心。它的材料来自哪里？","ans":2,"why":"一件用缴获的降落伞布做成的背心，让读者看见生活条件和人物作风。","opts":["外商送来的丝绸","新买的呢料","缴获的降落伞布"]},{"id":"b3","cat":"名著","unit":"《红星照耀中国》","kind":"write","q":"用“背心”这个细节，怎样说明彭德怀的特点？","ans":"彭德怀穿着用缴获的降落伞布做的背心。身为指挥员，他依然穿得朴素。","why":"先说衣料来源，再联系人物身份。单写“伟大”缺少证据。"},{"id":"b4","cat":"名著","unit":"《红岩》","kind":"pick","q":"《红岩》的两位作者是哪一组？","ans":0,"why":"两位作者都有在狱中斗争的经历。记住两个姓，再补全名字。","opts":["罗广斌、杨益言","斯诺、杨益言","罗广斌、斯诺"]},{"id":"b5","cat":"名著","unit":"《红岩》","kind":"pick","q":"白公馆、渣滓洞的斗争故事，主要发生在哪座城市？","ans":2,"why":"把重庆、白公馆、渣滓洞连在一起记。","opts":["上海","延安","重庆"]},{"id":"b6","cat":"名著","unit":"《红岩》","kind":"write","q":"江姐得知丈夫牺牲后，仍然坚持完成任务。如何从这里看出她的坚强？","ans":"她有失去亲人的痛苦，却仍能克制悲伤，继续执行任务。越能写出选择有多难，越能看出她的坚定。","why":"把困境和选择写在同一句里。答出大意即可。"},{"id":"b7","cat":"名著","unit":"《红星照耀中国》","kind":"pick","q":"这本书还曾以哪个中文书名出版？","ans":0,"why":"“西行”提示记者前往中国西北采访的行程。","opts":["《西行漫记》","《朝花夕拾》","《长征组歌》"]},{"id":"b8","cat":"名著","unit":"《红星照耀中国》","kind":"pick","q":"斯诺写到的书中事实，主要通过哪种方式获得？","ans":1,"why":"他到现场观察并采访不同的人，书中也有对这些材料的分析。","opts":["编写虚构日记","实地走访和采访","只整理报刊传闻"]},{"id":"b9","cat":"名著","unit":"《红星照耀中国》","kind":"write","q":"怎样用一个生活细节来解释“生活简朴”？请举一个书中的例子。","ans":"例如斯诺看到毛泽东住处简陋，衣服打着补丁。这些细节让人感受到他的俭朴。也可举彭德怀的背心。","why":"别把自己的推测当作人物原话。"},{"id":"b10","cat":"名著","unit":"《红岩》","kind":"pick","q":"小说里谁长期装疯，暗地里坚持斗争？","ans":1,"why":"华子良用装疯的方式保护自己，寻找机会联络同志。","opts":["许云峰","华子良","成岗"]},{"id":"b11","cat":"名著","unit":"《红岩》","kind":"pick","q":"哪一个细节能支持“小萝卜头渴望学习”这个判断？","ans":0,"why":"答题时，找一个能直接印证判断的动作。","opts":["在狱中仍坚持学习","住在白公馆","个子比同龄人小"]},{"id":"b12","cat":"名著","unit":"《红岩》","kind":"write","q":"用两句话向没读过《红岩》的同学介绍小萝卜头。","ans":"他在狱中长大，生活艰难却努力学习，还帮助传递消息。从这些事能看到他的好学和勇敢。","why":"给出人物处境和具体行动。只说“我很感动”还不够。"},{"id":"b13","cat":"名著","unit":"《红星照耀中国》","kind":"pick","q":"“斯诺在 1936 年进入中国西北采访。”这句话属于哪一类？","ans":0,"why":"时间、地点、事件可查证。评价则包含作者的看法。","opts":["可核查的事实","个人好恶","虚构情节"]},{"id":"b14","cat":"名著","unit":"《红星照耀中国》","kind":"pick","q":"斯诺到达陕北时，谁用英语和他交谈，并帮助他安排采访？","ans":2,"why":"联系周恩来的外语能力、待人方式和安排工作的细心来记。","opts":["彭德怀","小萝卜头","周恩来"]},{"id":"b15","cat":"名著","unit":"《红星照耀中国》","kind":"write","q":"如果你也去采访一位长征亲历者，问什么问题才容易听到具体故事？","ans":"例如“您过草地时最难熬的是哪一天？当时身边的人做了什么？”","why":"具体到一个时段、一个选择，往往比只问“累不累”更能得到细节。"},{"id":"b16","cat":"名著","unit":"《红岩》","kind":"pick","q":"哪位人物在地牢中挖通道，把生的希望留给战友？","ans":0,"why":"把许云峰和通道联系起来，再想他为何这么做。","opts":["许云峰","甫志高","刘思扬"]},{"id":"b17","cat":"名著","unit":"《红岩》","kind":"pick","q":"江姐面对审讯，始终不泄露秘密。哪组品质与这一选择联系最直接？","ans":1,"why":"人物的品质要从他在压力下怎样选择来判断。","opts":["活泼、好学","忠诚、坚贞","幽默、乐观"]},{"id":"b18","cat":"名著","unit":"《红岩》","kind":"write","q":"许云峰和华子良都为战友争取机会，两人的做法有什么不同？","ans":"许云峰在地牢里秘密挖通道。华子良长期装疯，伺机与外界取得联系。两种做法都需要耐心和意志。","why":"比较题要写到两个人，再落到共同点。"},{"id":"b19","cat":"名著","unit":"两本书对照","kind":"pick","q":"《红星照耀中国》和《红岩》分别是什么类型的作品？","ans":2,"why":"前者注重采访证据，后者用小说艺术组织情节和人物。","opts":["两本都是小说","两本都是采访记录","纪实作品、长篇小说"]},{"id":"b20","cat":"名著","unit":"两本书对照","kind":"pick","q":"把人物和作品配对，哪一组全对？","ans":1,"why":"彭德怀与周恩来是斯诺采访和观察的对象。江姐和许云峰是《红岩》中的人物。","opts":["《红岩》中的斯诺、彭德怀","《红岩》中的江姐、许云峰","《红星照耀中国》中的江姐、小萝卜头"]},{"id":"b21","cat":"名著","unit":"两本书对照","kind":"write","q":"两本书都写到艰苦条件下的人。各举一个细节，说明他们怎样面对困难。","ans":"斯诺看到红军学员用传单背面记笔记。《红岩》写小萝卜头在狱中坚持学习。两处都能看出对学习机会的珍惜。","why":"答案可不同。要有两本书、两个细节和一个共同点。"},{"id":"b22","cat":"名著","unit":"《红星照耀中国》","kind":"pick","q":"书中既有重要领导者，也有“红小鬼”。这样写的好处是？","ans":2,"why":"年龄、经历不同的人，让我们从多种角度看见队伍的面貌。","opts":["只为增加字数","证明所有经历都一样","让读者看到普通成员的生活与精神"]},{"id":"b23","cat":"名著","unit":"《红星照耀中国》","kind":"pick","q":"“他穿着一件打补丁的衣服”和“他生活俭朴”两句话，哪句直接写眼前所见？","ans":0,"why":"先找眼睛能看到的东西，再辨认由它推出的判断。","opts":["第一句","第二句","两句都是评价"]},{"id":"b24","cat":"名著","unit":"《红星照耀中国》","kind":"write","q":"把“实地采访”的方法用到校园报道中，你会怎么核实一场比赛的结果？","ans":"我会对照正式成绩单，再采访裁判或参赛者，核实名次和关键过程。","why":"分清亲眼所见、别人转述和自己的判断，体现纪实意识。"},{"id":"b25","cat":"名著","unit":"《红岩》","kind":"pick","q":"《红岩》依据真实历史创作，读它时怎样看待人物和原型？","ans":1,"why":"小说可以综合多个人物的经历、加工情节。讨论书中形象要回到文本。","opts":["每句话都是史料原文","人物有现实基础，也有艺术加工","小说完全没有历史依据"]},{"id":"b26","cat":"名著","unit":"《红岩》","kind":"pick","q":"哪一组人物都出自《红岩》？","ans":0,"why":"回想狱中斗争的故事，联系每个人的行动。","opts":["成岗、刘思扬","周恩来、彭德怀","斯诺、江姐"]},{"id":"b27","cat":"名著","unit":"《红岩》","kind":"write","q":"任选《红岩》中的一个人物，说说你能把他的一种品质用在哪件小事上。","ans":"例如小萝卜头在艰苦条件下仍努力学习。我也可以在遇到读不懂的文言句子时，先查注释再求助。","why":"联系生活要写能做到的行动，并说清行动与书中人物的联系。"},{"id":"r28","cat":"阅读","unit":"自编短文 · 伞朝哪边倾","kind":"write","q":"“推了推”和“深了一大块”连在一起，有什么表达效果？","ans":"“推了推”写爸爸悄悄把伞让给我。“深了一大块”暗示他自己淋湿了。两个细节连起来，让人感到他不声张的关爱。","why":"先解释动作，再解释颜色的变化，最后写感受到的情感。","passage":"走出校门，爸爸把伞朝我这边推了推。过了两条街，我才发现他的右肩比左肩深了一大块。"},{"id":"r29","cat":"阅读","unit":"自编短文 · 停表","kind":"write","q":"教练为什么没有接秒表？请联系动作和语言作答。","ans":"让“我”按下归零键，暗示失败后可以重新开始。“明天，还是这个点”说明他愿意继续陪“我”训练，给“我”信心。","why":"两条证据都要用。“他很善良”太笼统。","passage":"接力赛输了。我低着头把秒表还给教练。他没有接，只把我的手指拨到归零键上。“明天，还是这个点。”"},{"id":"r30","cat":"阅读","unit":"自编短文 · 课桌上的线","kind":"write","q":"同一条线出现两次，表现了“我”怎样的变化？","ans":"最初画线是为了划清界限。后来主动挪书，是为了给同桌让地方。由在意自己的空间变为懂得体谅别人。","why":"前后变化题要答出起点和终点，两端都找一个动作。","passage":"开学第一天，我拿尺子在课桌正中画了一条线。期末前，同桌打着石膏回来，我把自己的书往左挪了挪，袖口擦花了那条线。"},{"id":"r31","cat":"阅读","unit":"自编短文 · 一盏灯","kind":"write","q":"结尾的“还是”能删吗？为什么？","ans":"不宜删。爷爷已经不修车，灯却照旧亮着。“还是”强调出这种延续，让人想到他在为晚归的“我”照路。","why":"说明词在句中的意思，比较删去后的差别，再说情感。","passage":"爷爷每天在巷口修车，天一黑就点一盏灯。后来他不再接活了。每次晚自习回家，我远远地还是能看见那盏灯。"},{"id":"r32","cat":"阅读","unit":"自编短文 · 屋顶花园","kind":"write","q":"如果把“这次校园观测中”和“约”都删掉，表述会有什么问题？","ans":"前一处限制结论适用范围，删掉会把局部观测扩大成普遍规律。“约”表示近似值，删掉会让人误以为温差恰好是 6 ℃。","why":"说明文不能只写“体现准确性”。两个词各限制了什么，要具体说明。","passage":"在这次校园观测中，晴天中午，种植区表面的平均温度比旁边裸露的水泥屋面低约 6 ℃。"},{"id":"r33","cat":"阅读","unit":"自编短文 · 图书角","kind":"write","q":"哪一个年级本月借出更多？哪个年级比上月增加得更多？写出数字。","ans":"本月八年级借出 125 本，比七年级多 5 本。七年级增加 40 本，八年级增加 25 本，因此七年级增加得更多。","why":"先看题目问的是本月总量，还是两个月的差值。两问分别作答。","passage":"七年级图书角上月借出 80 本，本月借出 120 本。八年级上月借出 100 本，本月借出 125 本。"},{"id":"r34","cat":"阅读","unit":"自编短文 · 迟到的掌声","kind":"write","q":"把“这才”换成“就”，读起来有什么不同？","ans":"“这才”突出掌声在“我”纠正错误并坚持读完之后响起，写出等待，也让这份肯定显得珍贵。“就”减弱了等待的意味。","why":"比较词语要放回事件的先后顺序中。","passage":"我念错了一个字，台下忽然静了。老师没有替我读，只轻轻点了一下头。我纠正后读完最后一行，掌声这才响起来。"},{"id":"r35","cat":"阅读","unit":"自编短文 · 借书时间","kind":"write","q":"有人说“全校同学都希望午休开馆”。这个结论有哪两个问题？","ans":"只调查了 100 名学生，不能直接代表全校。受访者中也只有 63 人选午休，“都”夸大了比例。","why":"找清楚调查对象和人数，再检验“全校”和“都”两个词。","passage":"学校打算延长图书馆开放时间。问卷显示，参加调查的 100 名学生里，63 人想在午休借书，25 人想在放学后借书，12 人没选。"},{"id":"r36","cat":"阅读","unit":"自编短文 · 排练","kind":"write","q":"用简洁的语言概括事情的起因、经过、结果。","ans":"两人排练时抢词，便一起标记停顿、协调节奏，正式演出时配合默契。","why":"保留人物、问题、解决办法和结果，删去不影响主线的细节。","passage":"最后一遍排练，我和阿宁又抢了同一句。我们把台词本摊在地上，在每个停顿处画一道斜线。正式演出时，他一抬手，我就知道该接哪一句了。"},{"id":"r37","cat":"阅读","unit":"自编短文 · 桥","kind":"write","q":"最后一句用了哪些说明方法？分别有什么好处？","ans":"列数字，用约 16 米交代跨度。作比较，借熟悉的篮球场宽度让读者直观感受桥拱有多宽。","why":"点出两种方法，再分别联系对象的特点。","passage":"老桥有五座桥拱。最大的桥拱宽约 16 米，比学校篮球场的宽度还多约 1 米。"},{"id":"c38","cat":"作文","unit":"限时提纲 · 这一次，我没有退缩","kind":"write","q":"用 5 分钟写三行。你原本想躲开什么？什么让你改变了主意？最后做了什么？","ans":"示例 · 上台前想把发言稿塞给同桌。看到纸角自己练习时留下的折痕，我深吸一口气。走到台前，声音发抖，我仍然读完了第一句。","why":"抓住“这一次”，用过去的一次退缩作简短对照。写自己的真事。"},{"id":"c39","cat":"作文","unit":"限时提纲 · 藏在细节里的爱","kind":"write","q":"家人做过哪件小事？写一个动作、一句原话，再写你当时没说出口的感受。","ans":"示例 · 爸爸把我湿掉的鞋垫摊开，放在风扇前。“明早还穿这双吧？”我本来还在埋怨他来得晚，忽然不知道怎么接话。","why":"把情绪放在动作之后，让读者先看见那件事。"},{"id":"c40","cat":"作文","unit":"限时提纲 · 误会解开了","kind":"write","q":"选一次和同学的误会。先写当时看见的表象，再写后来才知道的真相，最后写你怎样补救。","ans":"示例 · 以为队友不肯出力。后来发现他把所有人的演示文稿重新排好。我把独自署名的封面换成全组的合影。","why":"详写真相揭开的一刻，补救动作比一句“我很后悔”更有力。"},{"id":"c41","cat":"作文","unit":"限时提纲 · 慢下来，才发现","kind":"write","q":"想一个每天经过的地点。过去忽略了什么？这次看到了什么？此后有什么改变？","ans":"示例 · 每天冲过校门口。一次等雨停，我看到保安叔叔把一辆辆自行车的车座擦干。后来进校，我开始停下来向他问好。","why":"“慢下来”和“发现”都要写到。发现可以很小，但要具体。"},{"id":"c42","cat":"作文","unit":"限时提纲 · 一次不完美的尝试","kind":"write","q":"写一次结果不理想的经历，重点写你发现了哪个问题，下次做法有什么不同。","ans":"示例 · 实验计时总是慢半拍。我把起点画清楚，又请同伴分别负责释放和计时。数据还是有误差，我却知道从哪里改了。","why":"不必把结尾硬写成获奖。把从失败中学到的具体办法写出来。"},{"id":"c43","cat":"作文","unit":"限时提纲 · 我也能温暖别人","kind":"write","q":"把一件受人帮助的经历改写成帮助别人的故事，哪些真实细节必须换？","ans":"示例 · 开头略写自己曾被同桌耐心教过。重点写这次我怎样陪新同学找错题、怎样忍住没直接报答案。","why":"题眼是“我也能”。详略要跟着题目换，不能只改标题。"},{"id":"c44","cat":"作文","unit":"限时提纲 · 写出紧张","kind":"write","q":"不用“紧张”“害怕”，写出上台前的十秒钟。可以暂停计时，先在纸上写 60 字。","ans":"示例 · 我把纸往下拉了半寸，又往上挪了半寸。主持人明明喊的是我的名字，我却跟着身边的人一起鼓起了掌。","why":"选一个反常的小动作，让读者感到紧张。"},{"id":"c45","cat":"作文","unit":"限时提纲 · 那句话，我记住了","kind":"write","q":"写一句你真听过的话。第一次听时怎么想？后来发生什么事，让你重新理解它？","ans":"示例 · 教练说“把眼睛往前看”。我以为他只是在讲跑姿。接力时掉了棒，捡起来继续跑的那一刻，我又想起这句话。","why":"同一句话在两处出现，含义要有变化。"},{"id":"c46","cat":"作文","unit":"限时提纲 · 这条路，有点不一样","kind":"write","q":"从家到学校的一段路上，选两处景物和一个人物。写清是什么让你觉得“不一样”。","ans":"示例 · 路和往常一样，卖早点的摊子也一样。第一次自己带弟弟上学，我注意到每个路口的车速，连绿灯的秒数都数得很仔细。","why":"变化可以来自景物，也可以来自自己的身份和心情。"},{"id":"c47","cat":"作文","unit":"限时提纲 · 考前审题","kind":"write","q":"任选两道题，“那一次，我长大了”和“谢谢你，给我勇气”。同一场演讲，你会分别详写哪一幕？","ans":"前一题详写自己决定不再逃避、迈上台的过程。后一题详写对方看见我的犹豫后，说了什么、做了什么，以及我因此发生的改变。","why":"比较两题的关键词。用同一件事，详写的对象和结尾落点要不同。"}],"dict":[{"group":1,"unit":"第1课 · 消息二则","words":["溃退","督战","泄气","要塞","摧枯拉朽"],"file":"audio/d1.m4a"},{"group":2,"unit":"第2课 · 中国人首次进入自己的空间站","words":["获悉","驻留","关键","轨道","机械"],"file":"audio/d2.m4a"},{"group":3,"unit":"第3课 · 首届诺贝尔奖颁发","words":["仲裁","遗嘱","颁发","巨额","建树"],"file":"audio/d3.m4a"},{"group":4,"unit":"第4课 · “飞天”凌空","words":["凌空","潇洒","轻盈","由衷","眼花缭乱"],"file":"audio/d4.m4a"},{"group":5,"unit":"第5课 · 一着惊海天","words":["浩瀚","娴熟","咆哮","镌刻","殚精竭虑"],"file":"audio/d5.m4a"},{"group":6,"unit":"第6课 · 国行公祭","words":["篡改","妄图","铭记","彰显","惨绝人寰"],"file":"audio/d6.m4a"},{"group":7,"unit":"第7课 · 藤野先生","words":["绯红","匿名","教诲","诘责","抑扬顿挫"],"file":"audio/d7.m4a"},{"group":8,"unit":"第8课 · 回忆鲁迅先生","words":["薪金","草率","咳嗽","吩咐","不以为然"],"file":"audio/d8.m4a"},{"group":9,"unit":"第9课 · 天上有颗“南仁东星”","words":["尴尬","潜质","筛选","篝火","瞠目结舌"],"file":"audio/d9.m4a"},{"group":10,"unit":"第10课 · 美丽的颜色","words":["燥热","沥青","窒息","荧光","筋疲力尽"],"file":"audio/d10.m4a"},{"group":15,"unit":"第15课 · 背影","words":["狼藉","赋闲","颓唐","琐屑","触目伤怀"],"file":"audio/d15.m4a"},{"group":16,"unit":"第16课 · 白杨礼赞","words":["开垦","倦怠","婆娑","伟岸","不折不挠"],"file":"audio/d16.m4a"},{"group":17,"unit":"第17课 · 散文二篇","words":["洗涤","繁殖","凋谢","遏制","濒临"],"file":"audio/d17.m4a"},{"group":18,"unit":"第18课 · 昆明的雨","words":["鲜腴","篱笆","暮年","密匝匝","连绵不断"],"file":"audio/d18.m4a"},{"group":19,"unit":"第19课 · 中国石拱桥","words":["雄跨","古朴","桥墩","推崇","巧妙绝伦"],"file":"audio/d19.m4a"},{"group":20,"unit":"第20课 · 苏州园林","words":["丘壑","嶙峋","映衬","斟酌","因地制宜"],"file":"audio/d20.m4a"},{"group":21,"unit":"第21课 · 人民英雄永垂不朽","words":["瞻仰","上溯","挑衅","天堑","慷慨激昂"],"file":"audio/d21.m4a"},{"group":22,"unit":"第22课 · 梦回繁华","words":["题跋","田畴","簇拥","长途跋涉","络绎不绝"],"file":"audio/d22.m4a"}],"videos":[{"id":1,"title":"三峡 · 沿和溯，船往哪儿开？","hook":"水往右流，两条船谁在逆流？","duration":38,"file":"video/v1.mp4","quiz":"如果水向左流，向右行船用“沿”还是“溯”？","answer":"用“溯”。船向右，水向左，船在逆流而上。"},{"id":2,"title":"野望 · 落晖，哪个偏旁？","hook":"看懂一抹夕阳，记住两个字。","duration":36,"file":"video/v2.mp4","quiz":"“树树皆秋色”后一句怎么写？说出“唯”和“晖”的偏旁。","answer":"山山唯落晖。“唯”是口字旁，“晖”是日字旁。"},{"id":3,"title":"黄鹤楼 · 乡愁从哪里来？","hook":"抓住两个景物，答出一个“愁”字。","duration":38,"file":"video/v3.mp4","quiz":"“烟波江上使人愁”写出怎样的感情？用上“日暮”和“烟波”解释。","answer":"天色渐暗，江面烟波迷蒙。诗人望不见故乡，心生思乡之愁。"},{"id":4,"title":"阅读 · 从一个动作读懂爸爸","hook":"他都转身了，为什么又走回来？","duration":39,"file":"video/v4.mp4","quiz":"把“又折回来”删掉，表达效果有什么不同？","answer":"少了先离开又回头的变化，爸爸舍不得分别的心情就没有那么突出了。"},{"id":5,"title":"作文 · 不写“紧张”，怎么写？","hook":"把镜头推近，看看手里那张纸。","duration":38,"file":"video/v5.mp4","quiz":"试着写一句考前的紧张，不能出现“紧张”二字。","answer":"示例可写“监考老师开始发卷，我去拿笔，笔帽连着两次都没拔下来。”写出一个能看见或听见的细节即可。"},{"id":6,"title":"名著 · 写品质，先找证据","hook":"两本书各用一件事，讲清一个人。","duration":42,"file":"video/v6.mp4","quiz":"《红星照耀中国》和《红岩》分别属于什么体裁？各举一件事说明人物品质。","answer":"《红星照耀中国》是纪实作品，斯诺实地采访，体现求真精神。《红岩》是长篇小说，江姐遭受酷刑仍保守秘密，体现坚贞不屈。"},{"id":7,"title":"孟子 · “人和”怎么翻译？","hook":"抓住两个“不如”，读出层层比较。","duration":37,"file":"video/v7.mp4","quiz":"“天时不如地利，地利不如人和”中，作者最强调什么？","answer":"最强调“人和”，也就是人心归向、内部团结。两次“不如”层层比较，突出人和的重要。"},{"id":8,"title":"默写 · 月光下，哪来的水草？","hook":"用一个月夜画面，记住三个偏旁。","duration":37,"file":"video/v8.mp4","quiz":"“庭下如积水空明”接下来怎么写？“柏”是什么偏旁？","answer":"水中藻、荇交横，盖竹柏影也。“柏”是木字旁。"}]};</script>
+<script>'use strict';
+const $=id=>document.getElementById(id),main=$('main'),sheet=$('sheet');
+const safe=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const icons={
+ home:'M3 10 12 3 21 10V20H15V14H9V20H3Z',practice:'M12 6Q8 2 2 5V19Q8 16 12 20Q16 16 22 19V5Q16 2 12 6V20',video:'M3 4H21V20H3Z M10 8.5 15 12 10 15.5Z',
+ wrong:'M6 3H20V21H6Q3 21 3 18V6Q3 3 6 3Z M4 17H20 M10 7 16 13 M16 7 10 13',
+ trophy:'M6 3H18V8Q18 15 12 15Q6 15 6 8Z M6 5H2Q2 11 6 11 M18 5H22Q22 11 18 11 M12 15V21 M7 21H17',
+ cal:'M4 5H20V21H4Z M4 10H20 M8 3V7 M16 3V7 M8 14H10 M14 14H16 M8 17.5H10',arrow:'M4 12H20 M13 5 20 12 13 19',back:'M14 5 7 12 14 19',next:'M9 5 16 12 9 19',close:'M5 5 19 19 M5 19 19 5',check:'M4 12 9 17 20 6',audio:'M3 14V12A9 9 0 0 1 21 12V14 M3 14H7V20H3Z M17 14H21V20H17Z',play:'M7 4 20 12 7 20Z',pause:'M8 5V19 M16 5V19',info:'M12 3A9 9 0 1 0 12 21A9 9 0 1 0 12 3 M12 11V16 M12 7V7.3'
+};
+const ic=n=>`<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="${n==='play'?'currentColor':'none'}" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="${icons[n]}"/></svg></i>`;
+const btn=(a,label,c='plain',v='')=>`<button type="button" class="${c}" data-a="${a}" data-v="${safe(v)}">${label}</button>`;
+const heading=(t,r='')=>`<div class="heading"><h2>${t}</h2>${r}</div>`;
+const panel=(s,c='')=>`<div class="panel ${c}">${s}</div>`;
+const bar=(a,b)=>`<div class="streak"><span style="width:${100*a/(b||1)}%"></span></div>`;
+const title=(t,p)=>`<div class="titlepage"><h1>${t}</h1><p>${p}</p></div>`;
+const sample=(arr,n)=>{const a=arr.slice();for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,n)};
+const plan=[
+ ['先试一关','先看《三峡》短片，拿张纸，试一下明天的范围。今天不计堂测。',[1],[1],[1],1],
+ ['三峡与野望','《三峡》第一组注释。默完《野望》，注意看“晖”的左边。',[1],[1],[1],2],
+ ['三峡与黄鹤楼','《三峡》第二组注释和重点句翻译。默诗后，圈出最容易写错的字。',[2],[2],[2,3],3],
+ ['明天模考','日表今天不排堂测。准备好文具，明早 7:30–9:30 模考，作文占 60 分。今晚可选做一个提纲。',[],[],[],5],
+ ['模考日','7:30–9:30 模考，含 60 分作文。总说明写明不排堂测，日表另列下面三项，作为选练，听老师安排。',[3],[3],[4,5],4],
+ ['拿出模考试卷','先盖住答案，重做卷上错的文言、古诗和新闻单元字词题，再和答案逐项核对。',[1,2,3],[1,2,3],[1,2,3,4,5,6],6],
+ ['元旦快乐','今天放假，不排堂测。愿意的话，讲一件假期里的小事，把一个动作说具体。',[],[],[],4],
+ ['休息一下','今天放假，不排堂测。明天恢复复习，先把纸笔和课本准备好。',[],[],[],8],
+ ['月下散步','《记承天寺夜游》注释和翻译，《渡荆门送别》默写。《藤野先生》先练第一部分。',[4],[4],[6,7],8],
+ ['山水与春景','《与朱元思书》注释和《钱塘湖春行》默写。接着复习《藤野先生》第二部分。',[5],[5],[7,8],4],
+ ['孟子讲人和','《得道多助，失道寡助》注释和翻译。今天的《庭中有奇树》重点练注释。',[6],[6],[9,10],7],
+ ['忧患与安乐','《生于忧患，死于安乐》注释和翻译，《龟虽寿》默写。',[7],[7],[15,16],5],
+ ['何为大丈夫','《富贵不能淫》注释和翻译。两首诗各默一处，回到书上逐字核对。',[8],[8,9],[17,18],6],
+ ['愚公与两首词','《愚公移山》注释和翻译。《渔家傲》练默写，《如梦令》练注释。',[9],[10,11],[19,20],8],
+ ['细柳营与三首诗','《周亚夫军细柳》注释和翻译。三首诗分别默写，别把篇名和句子配错。',[10],[12,13,14],[21,22],4],
+ ['文言挖空 · 一','《三峡》《答谢中书书》《记承天寺夜游》。写完一篇，自己对照课文订正。',[1,2,3,4],[],[],8],
+ ['文言挖空 · 二','《与朱元思书》《愚公移山》。圈出漏掉的虚词，合上书再写一遍。',[5,9],[],[],1],
+ ['孟子三章挖空','《得道多助，失道寡助》《生于忧患，死于安乐》《富贵不能淫》。注意句子次序。',[6,7,8],[],[],7],
+ ['期末考试开始','语文明天上午考。只翻自己还会错的题，准备好文具，早点睡。',[],[],[],0],
+ ['今天上午考语文','提前 30 分钟到校，带齐文具。全卷 140 分，用时 120 分钟。先看清题目要求，交卷前留时间查漏。',[],[],[],0]
+].map(([name,note,v,p,w,m],i)=>({name,note,v,p,w,m,i}));
+const dayms=86400000,base=Date.UTC(2026,11,26),nowDay=()=>Math.floor((Date.now()+28800000-base)/dayms),curDay=()=>plan[nowDay()]?nowDay():0;
+function date(i,full=false){let d=new Date(base+i*dayms);return (d.getUTCMonth()+1)+(full?' 月 ':'/')+d.getUTCDate()+(full?' 日':'')}
+const week=i=>'周'+'六日一二三四五'[i%7];
+const storageKey='yw8.daily.2026.v1';
+let saved=true,st={records:{},wrong:{},views:{},extra:[],notes:{},checks:{}};
+try{Object.assign(st,JSON.parse(localStorage.getItem(storageKey)||'{}'))}catch(e){saved=false}
+function save(){try{localStorage.setItem(storageKey,JSON.stringify(st))}catch(e){saved=false}}
+save();
+let day=curDay(),tab='home',topic='诗词',session=null,timer=null,prevFocus,activeMovie=0;
+const {qs,videos,dict}=DATA;
+const listens=dict.map(x=>({...x,id:'d'+x.group,cat:'听写',kind:'audio',q:'准备纸笔，听写这 5 个词。',ans:x.words.join('、'),why:'每个错字改写三遍，盖住答案再听一次。'}));
+const all=qs.concat(listens),lookup=Object.fromEntries(all.map(x=>[x.id,x])),cats=['诗词','文言','字词','听写','名著','阅读','作文'];
+const by=(cat,groups)=>all.filter(q=>q.cat===cat&&(!groups||groups.includes(q.group)));
+const wrong=(due=false)=>Object.keys(st.wrong).filter(id=>lookup[id]&&(!due||st.wrong[id]<=nowDay())).sort((a,b)=>st.wrong[a]-st.wrong[b]).map(id=>lookup[id]);
+const rec=(i=day)=>st.records[i]||{},done=(a,i=day)=>a.filter(q=>rec(i)[q.id]!==undefined).length;
+const sub=(a,b)=>a.filter(q=>q.sub===b);
+const uniq=a=>[...new Set(a)],names=a=>uniq(a.map(x=>x.unit)).join('、');
+const tagDone=()=>'<span class="tag done" aria-label="已完成">'+ic('check')+'</span>';
+const themes={文言:'',诗词:'orange',字词:'sky',听写:'purple',名著:'orange',阅读:'sky',作文:''};
+function row(c,t,s,a,v,tag='',finished=false){
+ return btn(a,`<i class="tileicon ${themes[c]||''}">${c==='听写'?ic('audio'):c[0]}</i><div><strong>${t}</strong><span class="small">${s}</span></div>${finished?tagDone():tag?'<span class="tag">'+tag+'</span>':ic('next')}`,'task'+(finished?' taskdone':''),v)
+}
+function courses(i=day){
+ const {v,p,w}=plan[i],arr=[],add=(cat,t,desc,a)=>{if(a.length)arr.push({cat,t,desc,a})};
+ const V=by('文言',v),P=by('诗词',p),W=by('字词',w),L=by('听写',w);
+ if(i===5){
+ add('文言','文言回扣','先订正试卷，再练已复习的注释。',sub(V,'释义').filter((_,j)=>j%3===0));
+ add('诗词','古诗回扣','《野望》《黄鹤楼》《使至塞上》各写一处。',p.map(k=>by('诗词',[k]).find(x=>x.kind==='write')));
+ add('字词','新闻单元 · 第 1–6 课','每课选一题，错词写在试卷旁。',w.map(k=>by('字词',[k])[1]));
+ }else if(i>=15){
+ v.forEach(k=>{let a=sub(by('文言',[k]),'默写');add('文言',a[0].unit,'挖空默写 · 先在纸上补全原句',a)})
+ }else if(v.length){
+ const tr=[2,8,10,11,12,13,14].includes(i);
+ add('文言',names(V),'注释'+(tr?' + 重点句翻译':' · 读懂句子再选词义'),V.filter(q=>q.sub==='释义'||(tr&&q.sub==='翻译')));
+ const ps=p.flatMap(k=>by('诗词',[k]).filter(q=>[6,11].includes(k)?q.kind==='pick':q.kind==='write'));
+ add('诗词',names(P),i===10?'注释 · 结合诗意解释词语':i===13?'前一首默写，后一首注释':'诗词默写 · 纸上写，对原句',ps);
+ add('字词','第 '+w.join('、')+' 课字词',L.map(x=>x.unit.split(' · ').pop()+(x.group===7?(i===8?'①':'②'):'')).join('、'),W.filter(q=>q.group!==7||(i===8?q===by('字词',[7])[0]:q!==by('字词',[7])[0])));
+ }
+ return arr
+}
+const core=(i=day)=>courses(i).flatMap(g=>g.a);
+function extras(){
+ const i=Math.max(day-1,0),b=by('名著').slice((i%9)*3,(i%9)*3+3),r=by('阅读')[i%10],c=by('作文')[i%10];
+ return [{cat:'名著',t:'名著三问',desc:names(b),a:b},{cat:'阅读',t:'阅读 · 说出依据',desc:r.unit.split(' · ').pop(),a:[r]},{cat:'作文',t:'5 分钟作文提纲',desc:c.unit.split(' · ').pop(),a:[c]}]
+}
+function videoRow(x){return btn('watch',`<span class="cover c${x.id-1}"><b>${'舟晖愁伞笔书和月'[x.id-1]}</b>${ic('play')}</span><div><strong>${x.title}</strong><span class="small">${x.hook}</span><span class="tag">${x.duration} 秒　·　${st.views[x.id]?'再看一次':'带一道随堂题'}</span></div>`,'task videoRow',x.id)}
+function dayType(i){return i===0?'热身':i===3?'备考':i===4?'模考':i===5?'订正':[6,7].includes(i)?'假期':i>=18?'考试':i>=15?'挖空':'复习'}
+function calendar(){
+ let start=Math.max(0,Math.min(day-2,plan.length-5));
+ return '<div class="daybar">'+plan.slice(start,start+5).map(({i})=>btn('day',`<span>${i===nowDay()?'今天':week(i)}</span><b>${date(i)}</b>`,day===i?'on':'',i)).join('')+btn('dates',ic('cal')+'全部','cal')+'</div>'
+}
+function showDates(){
+ modal('全部日程',`<p class="small">2026 年 12 月至 2027 年 1 月。按北京时间选中今天，也可以提前练或补练。</p><div class="topspace">${plan.map(({i,name})=>{let a=core(i);return btn('day',`<b>${date(i)}</b><span>${name}</span><em>${a.length?done(a,i)+'/'+a.length:dayType(i)}</em>`,'calday '+(i===day?'on':''),i)}).join('')}</div>`)
+}
+function home(){
+ const d=plan[day],groups=courses(),a=core(),n=done(a),due=wrong(true),f=!!a.length&&a.length===n,off=[6,7].includes(day),exam=day>=18;
+ const gRow=(g,j,key)=>row(g.cat,g.t,g.desc,key,j,g.a.length+' 题',done(g.a)===g.a.length);
+ let primary=a.length?btn('daily',(f?'再练一轮':n?'继续闯关':day===0?'试试第一关':day===4?'开始选练':'开始闯关')+ic('arrow'),'mainbtn'):day===3?btn('extra','练一个提纲'+ic('arrow'),'mainbtn',2):off?btn('watch','看条短片'+ic('play'),'mainbtn',d.m):btn('wrong','回看错题'+ic('arrow'),'mainbtn');
+ return calendar()+`<section class="hero">${$('landscape').innerHTML}
+ <div class="eyebrow">${date(day,true)}　·　${dayType(day)}</div>
+ <h1>${d.name}</h1><span class="small">${a.length?groups.length+' 关　·　已练 '+n+' / '+a.length+' 题':off?'不排堂测，安心过节':day===3?'不排堂测，准备明早模考':'不加新题，放松心情'}</span>
+ ${primary}${day!==curDay()&&plan[nowDay()]?btn('day','回今天','return',curDay()):''}</section>`+
+ (due.length?btn('due',ic('wrong')+'到期错题 '+due.length+' 道，先试着自己答。<b>去复习 ›</b>','nudge'):'')+
+ (day===0?heading('先看一条',btn('video','全部短片 ›'))+panel(videoRow(videos[d.m-1])):'')+
+ (a.length?heading(day===0?'明天要复习什么':day===4?'日表中的选练':day===5?'订正后再练':day>=15?'纸笔默写':'跟着日表练',btn('guide','怎么学 '+ic('info')))+panel(groups.map((g,j)=>gRow(g,j,'course')).join('')):'')+
+ `<p class="tip">${d.note}</p>`+
+ (d.w.length?heading('拿出纸笔听写','<span class="small">任选一课 · 5 词</span>')+panel(by('听写',d.w).map(q=>row('听写',q.unit,'先写再核对 · 约 1 分钟','one',q.id,'听写',!!done([q]))).join('')):'')+
+ (d.m&&day!==0?heading(off?'随便看看':'配套短片',btn('video','全部短片 ›'))+panel(videoRow(videos[d.m-1])):'')+
+ (!exam&&!off?heading('再选一项','<span class="small">有余力再练</span>')+panel(extras().map((g,j)=>gRow(g,j,'extra')).join('')):'')+
+ (!exam&&!off?heading('收好今天的错题',btn('guide','家庭复习建议 ›'))+panel(row('记','记下纸质卷上的错题',st.notes[day]?'已记在这台设备上，点开查看。':'写下错在哪里，明天盖住答案再做。','note',day),''):'' )+
+ (day>0&&st.notes[day-1]?'<div class="tip">'+btn('note','查看上一天的纸笔错题 ›','plain',day-1)+'</div>':'')+
+ '<div class="smallfoot">本页练习按日表自编。进度只存本机当前浏览器。'+btn('info','范围与说明 ›')+'</div>'
+}
+
+function units(c){
+ const A=by(c);
+ if(c==='阅读'||c==='作文')return A.map(q=>({t:q.unit.split(' · ').pop(),a:[q]}));
+ return uniq(A.map(x=>x.unit)).map(t=>({t,a:A.filter(x=>x.unit===t)}))
+}
+function practice(){
+ const random={诗词:'随机默写 5 题',文言:'抽查 5 个注释',字词:'随机抽 5 题',听写:'随机听写 5 词',名著:'随机抽 3 题',阅读:'随机读一篇',作文:'随机抽 1 题'}[topic];
+ return title('专项练习','挑一项薄弱的练。写完再翻答案，错一处就标记。')+
+ '<div class="tabs">'+cats.map(c=>btn('topic',c,topic===c?'on':'',c)).join('')+'</div>'+
+ btn('rand',random+ic('arrow'),'mainbtn wide')+
+ (topic==='文言'?'<div class="pair">'+btn('tr','练句子翻译','soft')+btn('blanks','练挖空默写','soft')+'</div>':'')+
+ (topic==='听写'?'<p class="tip">每课 5 词，每词读两遍。第二遍偶尔用短语提示，只写第一遍的词。可以暂停和回放。</p>':'')+
+ (topic==='诗词'?btn('custom','补录日表未列名的 4 首诗词 ›','plain wide'):'')+
+ heading(topic==='作文'?'选个题目写提纲':topic==='阅读'?'选一篇短文':'按篇目练习','<span class="small">共 '+units(topic).length+' 组</span>')+
+ panel(units(topic).map((u,i)=>row(topic,u.t,{诗词:'默写 + 注释赏析',文言:'释义 + 翻译 + 默写',字词:'字音 + 字形 + 语境',听写:'听两遍，写在纸上',名著:'人物、情节和精神',阅读:'写下答案，再对得分点',作文:'5 分钟 · 在纸上列提纲'}[topic],'unit',i,topic==='听写'?'5 词':u.a.length+' 题')).join(''))+
+ '<div class="smallfoot">字词与听写按日表课号选编，范围以课本和老师要求为准。'+btn('info','查看说明 ›')+'</div>'
+}
+function movies(){
+ return title('一条短片，一个问题','听到提问先暂停，自己说出答案。看完换个例子再试。')+
+ '<div class="topspace">'+panel(videos.map(videoRow).join(''))+'</div>'
+}
+function watch(id){
+ let v=videos[id-1];activeMovie=id;
+ modal('随堂短片 · '+v.duration+' 秒',`<video id="clip" playsinline webkit-playsinline="true" x5-playsinline="true" controls preload="metadata" src="${v.file}" aria-label="${safe(v.title)}"></video><h2 class="topspace">${v.title}</h2><div class="tip"><b>换个问法</b><p>${v.quiz}</p><div id="vanswer">${btn('revealV','想好了，看答案 ›')}</div></div><div class="pair">${btn('close','返回','ghost')}${btn('tie','练一道相关题','mainbtn',v.id)}</div><p class="small topspace">如果播放未开始，请轻点画面中的播放键。</p>`);
+ let el=$('clip');el.onended=()=>{st.views[id]=true;save()};el.play().catch(()=>{});
+}
+function errors(){
+ let A=wrong(),due=wrong(true),notes=Object.keys(st.notes).filter(k=>st.notes[k]).sort((a,b)=>b-a);
+ return title('我的错题本','今天错的题先订正，隔天再答对就移出。进度跟随这台设备。')+
+ (A.length?`<div class="panel pad topspace"><h2>${due.length?'今天到期 '+due.length+' 道':'今天的错题，明天再测'}</h2><p class="small">共 ${A.length} 道待巩固。今天也可以先练一遍。</p><div class="pair">${due.length?btn('due','先练到期的','mainbtn'):''}${btn('redo','全部重练',due.length?'soft':'mainbtn')}</div></div>`+
+ heading('点开单题再练')+panel(A.map(x=>row(x.cat,x.unit,safe(x.q.slice(0,28))+(x.q.length>28?'…':''),'one',x.id,st.wrong[x.id]<=nowDay()?'到期':'明天')).join('')):
+ '<div class="panel pad topspace"><h2>暂时没有要重练的题</h2><p class="small">选错的题、自己点了“还要练”的题会自动放到这里。</p>'+btn('practice','去练一组 ›')+'</div>')+
+ heading('纸上的错题',btn('note','记一条 ›','plain',day))+
+ (notes.length?panel(notes.map(k=>row('记',date(+k,true),safe(st.notes[k]),'note',k)).join('')):'<p class="small">课堂卷上的错题，记下题号和原因，方便下次复查。</p>')
+}
+function modal(t,s){
+ prevFocus=document.activeElement;
+ sheet.innerHTML=`<div class="subtop"><h2 id="dlgTitle">${t}</h2><button data-a="close" aria-label="关闭" class="drawerclose">${ic('close')}</button></div>${s}`;
+ sheet.setAttribute('aria-labelledby','dlgTitle');$('veil').hidden=false;document.body.classList.add('lock');sheet.scrollTop=0;sheet.querySelector('button').focus({preventScroll:true})
+}
+function close(){
+ if($('veil').hidden)return;
+ if($('clip'))$('clip').pause();
+ sheet.innerHTML='';$('veil').hidden=true;document.body.classList.remove('lock');
+ if(prevFocus&&prevFocus.isConnected)prevFocus.focus({preventScroll:true})
+}
+function guide(){
+ modal('今晚这样复习',`<section><p>备一张纸、一支笔和课本。先想，再答，最后才看解析。</p>
+ ${heading('10 分钟 · 背和默')}<p>看一条相关短片。合上书，默写当天的诗文，逐字对照课本。写错的字改三遍，盖住再默。</p>
+ ${heading('5 分钟 · 听写或口答')}<p>选一课听写 5 个词，或者抽问 5 个文言注释。遇到翻译，先说清谁做了什么，再补关键词。</p>
+ ${heading('3 分钟 · 给家长讲错题')}<p>拿出当天堂测卷，用自己的话说清哪题错了、为什么、改过没有。请家长在纸质背诵表上签字。</p>
+ ${heading('2 分钟 · 名著三问')}<p>讲清谁做了什么、哪个细节能看出什么品质。还有时间，读一篇范文，聊一个能用在作文里的真事。</p>
+ <p class="tip">课堂堂测 15 分钟。家庭复习约 20 分钟，页面是抽练，不用把所有选练都做完。睡前收好手机。</p></section>`)
+}
+function info(){
+ modal('范围与使用说明',`<section><p>日程从 2026 年 12 月 27 日到 2027 年 1 月 14 日。12 月 26 日可提前热身。点“全部”切换日期。</p>
+ <p>老师总表要求 18 首诗词，日表只写出 14 首。其余 4 首请按老师确认的篇名，在“专项练 → 诗词”补录。文言文按日表分组。</p>
+ <p>这里有 ${qs.length} 道自编练习、18 组听写和 8 条短片。字词与音频按课号精选，未取得逐词清单。原文、注释和考试安排以手中教材和老师的最新通知为准。</p>
+ <p>卷面 140 分，积累与运用 28 分，阅读与鉴赏 52 分，写作 60 分。整本书阅读附加题 8 分，计入后不超过 140 分。</p>
+ <p>选择题自动判分。默写、听写、翻译、阅读和提纲等按参考答案自己核对。开放题允许不同表达。</p>
+ <p>进度、备注和补录只保存在当前浏览器，不上传。清除缓存、换设备或换浏览器可能看不到原进度。请勿写入个人信息。</p>
+ <details><summary>题材参考与核对</summary><p class="small"><a target="_blank" rel="noopener" href="https://www.chinawriter.com.cn/n1/2021/0428/c404063-32090395.html">中国作家网 · 红岩</a><br><a target="_blank" rel="noopener" href="https://ent.people.com.cn/n1/2021/0416/c1012-32079347.html">人民网 · 红星照耀中国</a><br><a target="_blank" rel="noopener" href="https://dangshi.people.com.cn/n1/2016/0608/c85037-28422358.html">人民网 · 斯诺采访细节</a><br><a target="_blank" rel="noopener" href="https://hudong.moe.gov.cn/jyb_xwfb/s5147/202509/t20250908_1412412.html">教育部 · 八上语文教材篇目</a></p></details></section>`)
+}
+function custom(){
+ modal('补录 4 首诗词',`<p class="small">日表未列出另外 4 首篇名。等老师确认后再填，默完一首勾一首。仅保存在本机。</p>${[0,1,2,3].map(i=>`<div class="row topspace"><input id="p${i}" maxlength="42" type="text" placeholder="第 ${15+i} 首篇名" aria-label="第 ${15+i} 首篇名" value="${safe(st.extra[i]?.name||'')}"><label class="row" style="flex:none"><input type="checkbox" id="k${i}" ${st.extra[i]?.done?'checked':''}>已默</label></div>`).join('')}${btn('saveCustom','保存到本机','mainbtn wide topspace')}`)
+}
+function note(i){
+ modal(date(i,true)+' · 纸笔错题',`<p class="small">写下题号、错因和正确做法。只在本机保存，不要填姓名。清空内容再保存可移除记录。</p><textarea id="notebox" aria-label="错题记录" maxlength="450" placeholder="例如，第 3 题把落晖写成落辉。想到夕阳，选日字旁。">${safe(st.notes[i]||'')}</textarea>${btn('saveNote','保存到本机','mainbtn wide topspace',i)}`)
+}
+function stats(){
+ let n=Object.values(st.records).reduce((s,a)=>s+Object.keys(a).length,0),m=plan.filter((_,i)=>core(i).length&&done(core(i),i)===core(i).length).length;
+ modal('我的进度',`<div class="brief"><div><b>${m}</b>已练完日程</div><div><b>${n}</b>已练题目</div><div><b>${wrong().length}</b>待巩固</div></div><p class="small">同一天重复练习一道题只计一次。答错、自己标记的题也算练过，第二天到错题本再答一次。</p><div class="pair">${btn('dates','查看日程','soft')}${btn('wrong','错题本','mainbtn')}</div>`)
+}
+function render(which=tab,top=true){
+ stopClock();session=null;close();tab=which;document.body.classList.remove('practiceMode');
+ let count=wrong().length;
+ $('score').innerHTML=ic('trophy')+'已练 '+Object.keys(rec()).length+' 题';
+ $('tabs').innerHTML=[['home','每日闯关'],['practice','专项练'],['video','看短片'],['wrong','错题本']].map(([a,t])=>btn(a,ic(a)+t+(a==='wrong'&&count?'<small>'+count+'</small>':''),tab===a?'on':'')).join('');
+ main.innerHTML=(saved?'':'<p class="help">浏览器未允许本机存储，关闭页面后进度可能消失。</p>')+({home,practice,video:movies,wrong:errors})[tab]();
+ if(top)window.scrollTo(0,0)
+}
+
+function stopClock(){clearInterval(timer);timer=null}
+function tick(){
+ if(!session||!$('clock'))return;
+ const s=session,left=Math.max(0,s.limit-Math.floor((s.elapsed+(s.since?Date.now()-s.since:0))/1000));
+ $('clock').textContent=left?String(Math.floor(left/60)).padStart(2,'0')+':'+String(left%60).padStart(2,'0'):'时间到，可继续';
+ $('pause').innerHTML=s.since?ic('pause')+'暂停':ic('play')+'继续';
+ $('pause').hidden=!left
+}
+function pause(){
+ let s=session;if(!s)return;
+ if(s.since){s.elapsed+=Date.now()-s.since;s.since=0;$('dictation')?.pause()}else s.since=Date.now();
+ tick()
+}
+function run(a,label){
+ if(!a.length)return;
+ close();stopClock();
+ const min=a[0].cat==='作文'?5:a[0].cat==='听写'?5:a.length>4?15:5;
+ session={a,label,limit:min*60,elapsed:0,since:Date.now(),i:0,judged:false,miss:[],origin:scrollY};
+ document.body.classList.add('practiceMode');ask();timer=setInterval(tick,400)
+}
+function ask(){
+ let s=session,q=s.a[s.i];s.judged=false;
+ let pick=q.kind==='pick',audio=q.kind==='audio',paper=q.cat==='作文'?'计时 5 分钟。拿纸列提纲，写下事件、关键细节和感受。':q.cat==='阅读'?'独立写下答案，标出原文依据。':q.sub==='翻译'?'先自己翻译，核对时重点看关键词和句意。':audio?'每个词读两遍，第二遍可能带短语。只写第一遍的词，来不及就暂停。':q.cat==='名著'?'先说出人物和事件，再讲一个细节。':'先在纸上默写，逐字核对。错字改三遍，再合上书默一次。';
+ main.innerHTML=`<div class="subtop">${btn('exit',ic('back')+'返回')}<div class="row"><span class="clock" id="clock"></span><button id="pause" data-a="pause"></button></div></div>
+ <div class="spread"><strong>${s.label}</strong><span class="small">第 ${s.i+1} / ${s.a.length} 题</span></div>${bar(s.i,s.a.length)}
+ <section class="panel qpanel"><div class="eyebrow">${q.cat}　·　${q.unit}${q.sub?'　·　'+q.sub:''}</div>
+ ${q.passage?'<div class="extract">'+safe(q.passage)+'</div>':''}<h2>${safe(q.q)}</h2>
+ ${pick?q.opts.map((v,i)=>btn('choose','<b>'+'ABCD'[i]+'</b>'+safe(v),'option',i)).join(''):'<p class="help">'+paper+'</p>'+(audio?'<audio id="dictation" controls preload="metadata" src="'+q.file+'"></audio>':'')+btn('show',q.cat==='作文'?'写好了，看提纲示例':q.cat==='阅读'?'写好了，看得分点':'我答完了，核对答案','mainbtn wide topspace')}
+ </section><div id="feedback" aria-live="polite"></div>`;
+ tick();window.scrollTo(0,0)
+}
+function reveal(){
+ let s=session,q=s.a[s.i];
+ if(q.kind==='pick'||s.judged)return;
+ main.querySelector('[data-a="show"]').hidden=true;
+ $('dictation')?.pause();
+ const head=q.kind==='audio'?'听写词语':q.cat==='作文'?'提纲示例':q.cat==='阅读'?'参考作答':'参考答案';
+ $('feedback').innerHTML=`<section class="explain goodbg"><h3>${head}</h3>${q.kind==='audio'?'<div class="words">'+q.words.map(w=>'<span>'+safe(w)+'</span>').join('')+'</div>':'<p class="openanswer">'+safe(q.ans)+'</p>'}<p class="why">${safe(q.why)}</p></section><p class="small topspace">${q.cat==='作文'||q.cat==='阅读'||q.sub==='翻译'||q.cat==='名著'?'表达可以不同，对照要点给自己判断。':'对照纸面，少字、错字也算需要再练。'}</p><div class="pair" id="rating">${btn('rate','还要练','peach',0)}${btn('rate','我答对了','mainbtn',1)}</div>`;
+ showEnd()
+}
+function showEnd(){requestAnimationFrame(()=>{const f=$('feedback');if(f&&f.getBoundingClientRect().bottom>innerHeight-16)f.scrollIntoView({block:'end'})})}
+function judge(n,pick){
+ const s=session;if(!s||s.judged)return;
+ const q=s.a[s.i],ok=pick?n===q.ans:!!n;
+ if((q.kind==='pick')!==pick)return;
+ s.judged=true;
+ if(!st.records[day])st.records[day]={};st.records[day][q.id]=ok;
+ if(!ok){s.miss.push(q);st.wrong[q.id]=nowDay()+1}
+ else if(st.wrong[q.id]<=nowDay())delete st.wrong[q.id];
+ save();const f=$('feedback');
+ if(pick){
+ main.querySelectorAll('.option').forEach((b,j)=>{b.disabled=true;if(j===q.ans)b.classList.add('good');else if(j===n)b.classList.add('bad')});
+ f.innerHTML=`<section class="explain ${ok?'goodbg':'badbg'}"><h3>${ok?'答对了':'再看一眼，正确选项是 '+'ABCD'[q.ans]}</h3><p>${safe(q.why)}</p></section>`
+ }else $('rating').remove();
+ f.insertAdjacentHTML('beforeend',`<p class="small topspace">${!ok?'已加入错题本，明天再练。':st.wrong[q.id]!==undefined?'这次答对了，隔天再答对一次就能移出错题本。':pick?'记住理由，再往下走。':'已记下你的自评。'}</p>${btn('next',(s.i===s.a.length-1?'查看结果':'下一题')+ic('arrow'),'mainbtn wide topspace')}`);
+ main.querySelector('.streak span').style.width=(100*(s.i+1)/s.a.length)+'%';showEnd()
+}
+function finish(){
+ stopClock();const {a,miss}=session;
+ main.innerHTML=`<div class="subtop">${btn('exit',ic('back')+'返回')}</div><div class="panel pad"><div class="resulttitle"><div class="eyebrow">${session.label} · 本轮已完成</div><b>${a.length-miss.length} / ${a.length}</b><h2>${miss.length?'再看看这 '+miss.length+' 道':'这一轮都答对了'}</h2></div>
+ <p class="small">${a.some(q=>q.kind!=='pick')?'结果包含你的自评。':''}${miss.length?'错题已加入错题本，今天订正，隔天再测。':'试着合上书，把刚才的一道题讲给家人听。'}</p>
+ <div class="pair">${miss.length?btn('again','只练错题','soft'):''}${btn('home','回每日闯关','mainbtn')}</div></div>${miss.length?heading('需要巩固')+panel(miss.map(q=>row(q.cat,q.unit,safe(q.q),'one',q.id)).join('')):''}${day===0||day===1?heading('看懂再默写')+panel(videoRow(videos[1])):''}`;
+ window.scrollTo(0,0)
+}
+function daily(){
+ let a=core(),todo=a.filter(q=>rec()[q.id]===undefined),due=wrong(true);
+ const rest=todo.length?todo:a;
+ if(due.length&&day===nowDay())run(uniq([...due.slice(0,3),...rest]),'先复习，再过关');else run(rest,date(day)+' 每日闯关')
+}
+function rand(){
+ let a=by(topic),n=5;if(topic==='文言')a=sub(a,'释义');if(topic==='诗词')a=a.filter(q=>q.kind==='write');if(topic==='名著')n=3;if(['阅读','作文','听写'].includes(topic))n=1;
+ run(sample(a,n),topic+' · 随机练')
+}
+const actions={
+ home:()=>render('home'),practice:()=>render('practice'),video:()=>render('video'),wrong:()=>render('wrong'),
+ day:i=>{day=+i;render('home')},dates:showDates,stats,guide,info,note:i=>note(+i),custom,close,
+ saveNote:i=>{st.notes[i]=$('notebox').value.trim();save();render(tab,false)},
+ saveCustom:()=>{st.extra=[0,1,2,3].map(i=>({name:$('p'+i).value.trim(),done:$('k'+i).checked}));save();render(tab,false)},
+ daily,course:j=>{let g=courses()[j];run(g.a,g.cat+' · 跟进度练')},extra:j=>{let g=extras()[j];run(g.a,g.t)},
+ one:x=>run([lookup[x]],lookup[x].cat+' · 单项练'),rand,unit:i=>run(units(topic)[i].a,topic+' · 按篇练'),
+ tr:()=>run(sample(sub(by('文言'),'翻译'),3),'文言 · 译三句'),blanks:()=>run(sample(sub(by('文言'),'默写'),5),'文言 · 挖空默写'),
+ topic:c=>{topic=c;render('practice')},due:()=>run(wrong(true),'隔天再测'),redo:()=>run(wrong(),'错题重练'),
+ watch:i=>watch(+i),revealV:()=>{$('vanswer').innerHTML='<p class="topspace"><b>'+safe(videos[activeMovie-1].answer)+'</b></p>';sheet.scrollTop=sheet.scrollHeight},
+ tie:i=>run([lookup[['v1d','p1a','p2b','r28','c44','b6','v6h','v4i'][i-1]]],'短片 · 趁热练'),
+ show:reveal,choose:n=>judge(+n,true),rate:n=>judge(+n,false),next:()=>{if(session&&session.judged){session.i++;session.i<session.a.length?ask():finish()}},
+ again:()=>run(session.miss,'本轮错题'),pause,exit:()=>{let y=session?.origin||0;render(tab,false);window.scrollTo(0,y)}
+};
+document.addEventListener('click',e=>{if(e.target===$('veil'))return close();const b=e.target.closest('[data-a]');if(!b||b.disabled)return;actions[b.dataset.a]?.(b.dataset.v)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+let lastDay=nowDay();
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden){if(timer&&session?.since)pause();return}
+ if(nowDay()!==lastDay&&!session&&$('veil').hidden){lastDay=nowDay();day=curDay();render('home')}
+});
+render('home');
+
+</script></body></html>
